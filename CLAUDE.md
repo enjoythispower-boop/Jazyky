@@ -32,3 +32,10 @@ Personal language-learning site for one user: Spanish (A2 basics → B1 → B1+ 
 - The plan never repeats very short sentences (fewer than 4 words, or 5 for Spanish translation); those stay in the manual modes.
 
 Serve the folder statically to run it.
+
+## Filtr MX/ES a přestavba (prosinec 2026)
+
+- Španělština je jen mexická a evropská: `data/mx-es-filter.js` (načítá se po datech, před `app.js`) vyřadí z `DATA.es` slovíčka s (AR), (CL), (CO), (VE), (UY), (SA), (CU), (PR), (BO), (PY), (EC), (PE), texty a dialogy z Jižní Ameriky a tituly „El realismo mágico“, „La Pachamama“, „El mate“ a „Un año en Buenos Aires“. U vícevariantních řádků vyřadí jen jihoamerickou variantu. Data v repozitáři zůstávají, filtr je vratný – vypnout jde v Nastavení (`settings.region = 'all'`, výchozí `'mx-es'`). Filtr zároveň přepisuje `route` na skutečnou cestu: Cancún → Mérida → Ciudad de México → Puebla → Oaxaca → Mazunte → Pochutla → Antigua → San Salvador → León → Granada → San José → Ciudad de Panamá.
+- Nový obsah: `data/es/b2-texty-mx.js` a `data/es/b2-dialogy-mx.js` (náhrady B2 pro CDMX / Oaxaca / Madrid), `data/es/b1p-slova-ca.js`, `data/es/b1p-texty-ca.js`, `data/es/b1p-dialogy-ca.js` (Střední Amerika), `data/es/b1-slova-eu.js` (evropské varianty, které chyběly: el zumo, la patata, el coche; `el móvil` a `el ordenador` už v datech byly). Nikdy ne `coger el autobús`.
+- `patch.js` (po `app.js`) a `patch.css`: pestřejší denní plán bez změny `app.js` – střídání bloků podle dne, týdenní vydání, tematické dny, obsah podle místa na cestě, nová slova jen při frontě splatných pod 20, slovo dne v kontextu, slovo v kontextu (pondělí), poslech → význam (středa), forma review podle přihrádky, fráze po tématech, „Moje slabá místa“, pás trasy na Dnes. Vše s fallbackem na původní funkce. Ruština se nemění.
+- `sw.js` je `jazyky-v30`; jeho `DATA` musí odpovídat skriptům v `index.html` včetně nových souborů.
