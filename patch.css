@@ -1,0 +1,30 @@
+/* Přestavba Jazyky (prosinec 2026): jen nové prvky z patch.js.
+   Vše v existující škále barev a typografii, žádná nová paleta. */
+
+/* V1: v úterý a ve čtvrtek jsou panely Dnes užší a vedle sebe jinak – obměna kompozice */
+.today-grid.alt { gap: 12px; }
+@media (min-width: 880px) {
+  .today-grid.alt { grid-template-columns: 1.2fr .8fr; }
+}
+
+/* V7: název vydání */
+.today-edition { margin: 4px 0 0; font-size: .78rem; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--accent); }
+
+/* V3: pás trasy na Dnes */
+.today-route { margin: 18px 0 4px; }
+.today-route .kicker { margin: 0 0 6px; font-size: .78rem; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.today-route .route { margin-top: 0; }
+
+/* V4 + K3: slovo dne v kontextu jako titulek */
+.word-day { margin: 20px 0 0; padding: 20px 22px; border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow); }
+.word-day .kicker { margin: 0 0 8px; font-size: .78rem; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--accent); }
+.word-day .wd-sent { margin: 0 0 4px; font: 450 1.3125rem/1.5 var(--serif); }
+
+/* K2: slovo v kontextu */
+.ctx-sent { font-size: 1.1875rem; margin: 0 0 2px; }
+
+/* V5: tón karty podle kroku – jen odstíny existující škály */
+html[data-flow-step="Poslech"] .stage,
+html[data-flow-step="Poslech · význam"] .stage { background: var(--accent-soft); border-radius: var(--r-lg); padding: 12px; }
+html[data-flow-step="Dialog"] .stage { background: var(--surface-raised); border-radius: var(--r-lg); padding: 12px; }
+html[data-flow-step="Čtení"] .stage { background: var(--surface); border-radius: var(--r-lg); padding: 12px; }
