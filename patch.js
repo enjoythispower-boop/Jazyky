@@ -220,22 +220,127 @@
   };
 
   /* ---------- K5: Moje slabá místa ---------- */
+  // Ikona: terč – dlaždice ji bere z MI[m.id] stejně jako u ostatních režimů
+  // (MODES žádné pole s ikonou nemají; proto tu dřív nebylo nic vidět).
+  MI.slaba = '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></svg>';
   MODES.push({ id: 'slaba', name: 'Moje slabá místa', desc: 'Slova, která opakovaně nejdou – jen ta, nic víc' });
   DATA.es.modeWords.slaba = 'mis puntos débiles';
   DATA.ru.modeWords.slaba = 'слабые места';
   MODE_ORDER.es.push('slaba');
   MODE_ORDER.ru.push('slaba');
+
+  const hardWords = () => withLang(L, () => allWords().filter(w => srs.hard(w.t)));
+
+  // Slovo v kontextu: věty, ve kterých se slovo vyskytuje, + výběr významu.
+  // Když pro slovo žádná věta není, spadne to na běžný výběr.
+  function slabaCtxStep(w, stage, done) {
+    const ss = sentsWith(wordStem(w), 2);
+    if (!ss.length) return stepChoice(w, allWords(), stage, done);
+    const pool = allWords();
+    const opts = shuffle([w, ...shuffle(pool.filter(x => x.t !== w.t)).slice(0, 3)]);
+    stage.innerHTML = `<div class="ctx">
+      <p class="kicker">Slovo v kontextu</p>
+      ${ss.map(s => `<p class="tl ctx-sent">${esc(s[0])}</p><p class="muted">${esc(s[1])}</p>`).join('')}
+      <p class="reply-label">Co znamená <b class="tl">${esc(w.t)}</b>?</p>
+      <div class="opts">${opts.map((o, j) => `<button type="button" class="opt" data-j="${j}">${esc(o.c)}</button>`).join('')}</div>
+      <div class="after" role="status"></div></div>`;
+    $$('.opt', stage).forEach(b => b.onclick = () => {
+      const ok = opts[+b.dataset.j].t === w.t;
+      $$('.opt', stage).forEach((o, i) => { o.disabled = true; if (opts[i].t === w.t) o.classList.add('ok'); else if (o === b) o.classList.add('bad'); });
+      srs.grade(w.t, ok);
+      $('.after', stage).innerHTML = fb(ok ? 'ok' : 'bad', ok ? '' : `<p>Správně: <span class="tl">${esc(w.t)}</span> — ${esc(w.c)}</p>`);
+      setTimeout(() => done(ok, { again: !ok }), 900);
+    });
+  }
+
+  // Poslech slova: slyšíš jen slovo, význam vybíráš z nabídky (nic se nepíše).
+  function slabaListenStep(w, stage, done) {
+    const pool = allWords();
+    const opts = shuffle([w, ...sample(pool.filter(x => x.t !== w.t && x.c !== w.c), 3)]);
+    stage.innerHTML = `<div class="listen">
+      <button type="button" class="play" data-play aria-label="Přehrát">${I.sound}<span class="ripple" aria-hidden="true"></span></button>
+      <p class="muted">Poslechni si slovo a vyber, co znamená.</p></div>
+    <div class="opts">${opts.map((o, k) => `<button type="button" class="opt" data-k="${k}"><kbd>${k + 1}</kbd>${esc(o.c)}</button>`).join('')}</div>
+    <div class="after" role="status"></div>`;
+    const play = $('[data-play]', stage);
+    const say = () => { play.classList.remove('on'); void play.offsetWidth; play.classList.add('on'); tts.say(w.t); };
+    play.onclick = say;
+    setTimeout(say, 250);
+    let answered = false;
+    const choose = k => {
+      if (answered) return;
+      answered = true;
+      const ok = opts[k] === w;
+      $$('.opt', stage).forEach((b, j) => { b.disabled = true; if (opts[j] === w) b.classList.add('ok'); else if (j === k) b.classList.add('bad'); });
+      srs.grade(w.t, ok);
+      if (ok) { setTimeout(() => done(true), 850); onKey = null; return; }
+      $('.after', stage).innerHTML = `<p>Správně: <span class="tl">${esc(w.t)}</span> — ${esc(w.c)}</p><button type="button" class="btn primary wide" data-next>Další</button>`;
+      const go = () => done(false, { again: true });
+      $('[data-next]', stage).onclick = go;
+      onKey = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } };
+    };
+    $$('.opt', stage).forEach(b => b.onclick = () => choose(+b.dataset.k));
+    onKey = e => { const k = +e.key - 1; if (k >= 0 && k < opts.length) choose(k); };
+  }
+
+  // Forma podle přihrádky (K7): 0–1 karta, 2 výběr, 3+ psaní; občas kontext/poslech.
+  function slabaForm(w) {
+    const b = (srs.get(w.t) || { b: 0 }).b;
+    const r = Math.random();
+    if (r < 0.2 && sentsWith(wordStem(w), 1).length) return 'kontext';
+    if (r < 0.32) return 'poslech';
+    return b >= 3 ? 'psani' : b === 2 ? 'vyber' : 'karticky';
+  }
+  const SLABA_STEPS = {
+    karticky: (w, stage, done) => stepCard(w, stage, done),
+    vyber: (w, stage, done) => stepChoice(w, allWords(), stage, done),
+    psani: (w, stage, done) => stepRecall(w, allWords(), stage, done),
+    kontext: slabaCtxStep,
+    poslech: slabaListenStep,
+  };
+
+  function slabaSession(form) {
+    const hard = shuffle(hardWords());
+    const items = form === 'mix' ? hard.map(w => ({ w, m: slabaForm(w) })) : hard;
+    session({
+      title: 'Moje slabá místa', back: `#/${L.code}/slaba`, items,
+      step: (x, stage, done) => {
+        if (form === 'mix') return SLABA_STEPS[x.m](x.w, stage, done);
+        return SLABA_STEPS[form](x, stage, done);
+      },
+      summary: x => wordSummary(x.w || x),
+    });
+  }
+
   route = function () {
     const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
     if (parts[1] === 'slaba') {
       L = DATA[parts[0]];
       document.documentElement.dataset.lang = parts[0];
-      const hard = withLang(L, () => allWords().filter(w => srs.hard(w.t)));
-      page('Moje slabá místa', `#/${L.code}`, `
+      const hard = hardWords();
+      const base = `#/${L.code}/slaba`;
+      const forms = ['karticky', 'vyber', 'psani', 'kontext', 'poslech', 'mix'];
+      if (parts[2] && forms.includes(parts[2])) {
+        if (!hard.length) {
+          page('Moje slabá místa', base, `<p class="empty">Zatím tu nic není – to je dobrá zpráva.</p>`);
+          return;
+        }
+        return slabaSession(parts[2]);
+      }
+      page('Moje slabá místa', base, `
         <section class="sec-head"><h2 class="display">Moje slabá místa</h2>
         <p class="muted">Slova, ve kterých ses spletl aspoň dvakrát. Žádné body, jen seznam k projití.</p></section>
-        ${hard.length ? `<ul class="words">${hard.map(w => `<li><span class="w-t tl">${esc(w.t)}</span><span class="w-c">${esc(w.c)}</span>${sayBtn(w.t, 'sm')}</li>`).join('')}</ul>
-        <a class="btn primary wide" href="#/${L.code}/opakovani">Projít opakování</a>`
+        ${hard.length ? `
+        <div class="ex-buttons">
+          <a class="ex" href="${base}/karticky"><b>Kartičky</b><small>Otoč a ohodnoť se</small></a>
+          <a class="ex" href="${base}/vyber"><b>Výběr</b><small>Vyber správný překlad</small></a>
+          ${typing() ? `<a class="ex" href="${base}/psani"><b>Psaní</b><small>Napiš slovo sám</small></a>` : ''}
+          <a class="ex" href="${base}/kontext"><b>V kontextu</b><small>Slovo ve větách</small></a>
+          <a class="ex" href="${base}/poslech"><b>Poslech</b><small>Slyšíš slovo, vybereš význam</small></a>
+        </div>
+        <a class="btn primary wide" href="${base}/mix">Procvičit slabá místa</a>
+        <p class="muted">Smíchané formy – karta, výběr nebo psaní podle toho, jak je slovo upevněné, občas věta nebo poslech.</p>
+        <ul class="words">${hard.map(w => `<li><span class="w-t tl">${esc(w.t)}</span><span class="w-c">${esc(w.c)}</span>${sayBtn(w.t, 'sm')}</li>`).join('')}</ul>`
         : `<p class="empty">Zatím tu nic není – to je dobrá zpráva.</p>`}`);
       return;
     }
