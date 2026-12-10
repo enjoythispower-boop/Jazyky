@@ -17,6 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="patch.css">
 </head>
 <body>
   <div id="app"></div>
@@ -63,7 +64,9 @@
       <p class="group-label">Časování</p>
       <div class="group">
         <label class="toggle"><span>Procvičovat i tvary pro <i>vosotros</i></span><input type="checkbox" name="vosotros"></label>
+        <label class="toggle"><span>Jen mexická a evropská španělština (bez Jižní Ameriky)</span><input type="checkbox" name="region"></label>
       </div>
+      <p class="group-note">Filtr vyřadí slovíčka, texty a dialogy specifické pro Jižní Ameriku. Vypnutím se vrátí všechno.</p>
 
       <p class="group-label">Záloha</p>
       <div class="group">
@@ -84,6 +87,7 @@
   <script src="data/es/a2-slova.js"></script>
   <script src="data/es/b1-slova.js"></script>
   <script src="data/es/b1-slova2.js"></script>
+  <script src="data/es/b1-slova-eu.js"></script>
   <script src="data/es/b1-vety.js"></script>
   <script src="data/es/b1-vety2.js"></script>
   <script src="data/es/b1-vety3.js"></script>
@@ -110,6 +114,9 @@
   <script src="data/es/b1p-dialogy2.js"></script>
   <script src="data/es/b1p-dialogy3.js"></script>
   <script src="data/es/b1p-fraze.js"></script>
+  <script src="data/es/b1p-slova-ca.js"></script>
+  <script src="data/es/b1p-texty-ca.js"></script>
+  <script src="data/es/b1p-dialogy-ca.js"></script>
   <script src="data/es/b2-slova.js"></script>
   <script src="data/es/b2-slova2.js"></script>
   <script src="data/es/b2-slova3.js"></script>
@@ -118,6 +125,8 @@
   <script src="data/es/b2-gramatika.js"></script>
   <script src="data/es/b2-dialogy.js"></script>
   <script src="data/es/b2-fraze.js"></script>
+  <script src="data/es/b2-texty-mx.js"></script>
+  <script src="data/es/b2-dialogy-mx.js"></script>
   <script src="data/ru/a0-slova.js"></script>
   <script src="data/ru/a0-vety.js"></script>
   <script src="data/ru/a0-texty.js"></script>
@@ -152,6 +161,8 @@
   <script src="data/ru/b1-gramatika.js"></script>
   <script src="data/ru/b1-dialogy.js"></script>
   <script src="data/ru/b1-fraze.js"></script>
+  <script src="data/mx-es-filter.js"></script>
   <script src="app.js"></script>
+  <script src="patch.js"></script>
 </body>
 </html>
