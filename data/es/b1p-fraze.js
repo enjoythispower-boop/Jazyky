@@ -5,121 +5,121 @@
   JZ.add('es', 'b1p', {
     phrases: [
       { name: 'Diskuse a názor', items: T(`
-        Yo lo veo de otra manera.|Já to vidím jinak.
-        No es para tanto.|Není to tak hrozné.
-        En eso tienes toda la razón.|V tom máš naprostou pravdu.
-        Hasta cierto punto, sí.|Do jisté míry ano.
-        Depende de cómo lo mires.|Záleží na tom, jak se na to díváš.
-        No lo había pensado así.|Takhle jsem o tom nepřemýšlel.
-        ¿Y eso qué tiene que ver?|A co to s tím má společného?
-        A mí no me convence.|Mě to nepřesvědčuje.
-        Eso no es lo que quise decir.|Tak jsem to nemyslel.
-        Puede que tengas razón.|Možná máš pravdu.
-        Ahí está el problema.|V tom je ten problém.
-        Visto así, tiene sentido.|Když se to vezme takhle, dává to smysl.`) },
+        Yo no estoy tan seguro de eso.|Tím si nejsem tak jistý.
+        Tampoco hay que exagerar.|Zase to není třeba přehánět.
+        En parte estoy de acuerdo contigo.|Částečně s tebou souhlasím.
+        Es cierto, pero no del todo.|To je pravda, ale ne úplně.
+        Todo depende del punto de vista.|Všechno záleží na úhlu pohledu.
+        Nunca lo había visto desde ese ángulo.|Nikdy jsem se na to nedíval z tohohle úhlu.
+        Eso no viene al caso.|To s tím nesouvisí.
+        No me termina de convencer tu idea.|Tvůj nápad mě úplně nepřesvědčil.
+        Creo que me expliqué mal.|Myslím, že jsem se špatně vyjádřil.
+        Quizás tengas parte de razón.|Možná máš částečně pravdu.
+        El problema está en otra parte.|Problém je někde jinde.
+        Si lo piensas bien, no es tan mala idea.|Když si to dobře promyslíš, není to tak špatný nápad.`) },
 
       { name: 'Zdvořilé prosby a návrhy', items: T(`
-        ¿Te importaría ayudarme con esto?|Nevadilo by ti mi s tím pomoct?
-        ¿Podría hacerme un favor?|Mohl byste mi udělat laskavost?
-        ¿Qué tal si vamos mañana?|Co kdybychom šli zítra?
-        ¿Y si lo dejamos para otro día?|A co to nechat na jindy?
-        Sería mejor que saliéramos temprano.|Bylo by lepší, kdybychom vyrazili brzy.
-        Te agradecería que me avisaras.|Byl bych ti vděčný, kdybys mi dal vědět.
-        ¿Le molestaría bajar un poco la música?|Vadilo by vám trochu ztlumit hudbu?
-        Si no es molestia, ¿me presta su pluma?|Jestli to nevadí, půjčíte mi pero?
-        ¿Me harías el favor de cerrar la puerta?|Zavřel bys prosím dveře?
-        Preferiría quedarme en casa.|Raději bych zůstal doma.
-        ¿Te parece bien a las ocho?|Hodí se ti to v osm?
-        Cuando puedas, me llamas.|Až budeš moct, zavolej mi.`) },
+        ¿Te molestaría acompañarme un momento?|Vadilo by ti na chvíli jít se mnou?
+        ¿Sería posible cambiar la fecha?|Bylo by možné změnit termín?
+        ¿Qué te parece si salimos más temprano?|Co kdybychom vyrazili dřív?
+        ¿Y si mejor lo hablamos en persona?|A co si o tom raději promluvit osobně?
+        Sería conveniente que reserváramos hoy.|Bylo by vhodné, abychom rezervovali ještě dnes.
+        Te agradecería mucho tu ayuda.|Byl bych ti za pomoc moc vděčný.
+        ¿Podría hablar un poco más bajo, por favor?|Mohl byste prosím mluvit trochu tišeji?
+        Si no le importa, me siento aquí.|Jestli vám to nevadí, sednu si sem.
+        ¿Me podrías pasar la sal, por favor?|Podal bys mi prosím sůl?
+        Prefiero no opinar sobre eso.|Raději se k tomu nebudu vyjadřovat.
+        ¿Te viene bien el sábado por la mañana?|Hodí se ti sobota dopoledne?
+        Llámame cuando tengas un momento.|Zavolej mi, až budeš mít chvíli.`) },
 
       { name: 'Stížnosti a reklamace', items: T(`
-        Quisiera hacer una reclamación.|Chtěl bych podat reklamaci.
-        Esto no es lo que pedí.|Tohle jsem si neobjednal.
-        Creo que hay un error en la cuenta.|Myslím, že je v účtu chyba.
-        Me cobraron dos veces.|Naúčtovali mi to dvakrát.
-        Lo compré ayer y ya no funciona.|Koupil jsem to včera a už to nefunguje.
-        ¿Me pueden devolver el dinero?|Můžete mi vrátit peníze?
-        Quiero hablar con el encargado.|Chci mluvit s vedoucím.
-        Llevo media hora esperando.|Čekám už půl hodiny.
-        No es la primera vez que pasa.|Neděje se to poprvé.
-        Esto no puede ser.|Tohle přece nejde.
-        ¿Qué solución me ofrecen?|Jaké řešení mi nabízíte?
-        Espero que lo resuelvan pronto.|Doufám, že to brzy vyřešíte.`) },
+        Vengo a presentar una queja.|Jdu podat stížnost.
+        Me trajeron un platillo equivocado.|Přinesli mi jiné jídlo, než jsem objednal.
+        En la cuenta aparece un cargo de más.|Na účtu je položka navíc.
+        Me cobraron un servicio que no recibí.|Naúčtovali mi službu, kterou jsem nedostal.
+        El producto llegó dañado.|Výrobek dorazil poškozený.
+        Quisiera un reembolso completo.|Chtěl bych vrátit celou částku.
+        ¿Puedo hablar con la persona encargada?|Můžu mluvit s odpovědnou osobou?
+        Nadie me ha atendido todavía.|Ještě se mi nikdo nevěnoval.
+        Ya es la segunda vez que ocurre.|Už se to stalo podruhé.
+        Así no se puede trabajar.|Takhle se pracovat nedá.
+        ¿Cómo piensan resolverlo?|Jak to hodláte vyřešit?
+        Espero una respuesta lo antes posible.|Očekávám odpověď co nejdříve.`) },
 
       { name: 'Podpora a soucit', items: T(`
-        Lo siento mucho.|Moc mě to mrzí.
-        Cuenta conmigo.|Počítej se mnou.
-        Ya verás que todo sale bien.|Uvidíš, že všechno dobře dopadne.
-        Me alegro mucho por ti.|Moc ti to přeju.
-        No te lo tomes a mal.|Neber si to zle.
-        ¿Quieres hablar de eso?|Chceš si o tom promluvit?
-        Tranquilo, no pasa nada.|V klidu, nic se neděje.
-        Te entiendo perfectamente.|Naprosto ti rozumím.
-        ¡Qué mala suerte!|To je smůla!
-        Estoy aquí para lo que necesites.|Jsem tu, kdybys cokoli potřeboval.
-        Lo hiciste muy bien.|Zvládl jsi to skvěle.
-        ¡Te lo mereces!|Zasloužíš si to!
-        Mi más sentido pésame.|Upřímnou soustrast.`) },
+        Siento mucho lo que pasó.|Moc mě mrzí, co se stalo.
+        Puedes contar conmigo para lo que sea.|Můžeš se mnou počítat, ať je to cokoliv.
+        Ánimo, las cosas van a mejorar.|Hlavu vzhůru, věci se zlepší.
+        Me da mucho gusto verte así.|Mám velkou radost, že tě takhle vidím.
+        No te preocupes, no me ofendí.|Neboj, neurazil jsem se.
+        Si necesitas desahogarte, te escucho.|Jestli se potřebuješ vypovídat, poslouchám.
+        Respira hondo y tómalo con calma.|Zhluboka se nadechni a ber to v klidu.
+        Sé exactamente cómo te sientes.|Přesně vím, jak se cítíš.
+        ¡Qué mala onda!|To je teda smůla! (mex. hovorově)
+        No estás solo en esto.|Nejsi v tom sám.
+        Hiciste un trabajo excelente.|Odvedl jsi skvělou práci.
+        Te mereces todo lo bueno.|Zasloužíš si všechno dobré.
+        Te acompaño en tu dolor.|Upřímnou soustrast. (doslova: jsem s tebou v tvé bolesti)`) },
 
       { name: 'V práci a na úřadě', items: T(`
-        ¿Me podría decir qué documentos necesito?|Mohl byste mi říct, jaké dokumenty potřebuju?
-        ¿Dónde tengo que firmar?|Kde to mám podepsat?
-        ¿Cuánto tarda el trámite?|Jak dlouho vyřízení trvá?
-        ¿Hay que pedir cita?|Musí se objednat?
-        Vengo a recoger mi pasaporte.|Jdu si vyzvednout pas.
-        Me falta un documento.|Chybí mi jeden dokument.
-        ¿Lo puedo hacer por internet?|Dá se to vyřídit přes internet?
-        Te escribo para confirmar la reunión.|Píšu ti, abych potvrdil schůzku.
-        ¿Podemos cambiar la reunión al jueves?|Můžeme přesunout poradu na čtvrtek?
-        Lo tendré listo para el viernes.|Do pátku to budu mít hotové.
-        Estoy hasta arriba de trabajo.|Mám práce nad hlavu.
-        ¿Me lo puede explicar otra vez?|Můžete mi to vysvětlit ještě jednou?
-        Quedo a la espera de su respuesta.|Těším se na vaši odpověď. (v e-mailu)`) },
+        ¿Qué requisitos piden para este trámite?|Jaké požadavky jsou pro tohle vyřízení?
+        ¿Firmo en la primera página?|Podepisuju se na první straně?
+        ¿En cuántos días estará listo?|Za kolik dní to bude hotové?
+        ¿Es necesario sacar cita antes?|Je nutné se předem objednat? (sacar cita = mex. objednat se)
+        Vengo por la renovación de mi licencia.|Jdu si obnovit řidičák.
+        Todavía me falta una copia de mi identificación.|Ještě mi chybí kopie dokladu totožnosti.
+        ¿Se puede pagar en línea?|Dá se platit online?
+        Le escribo para confirmar nuestra cita.|Píšu vám, abych potvrdil naši schůzku.
+        ¿Podríamos posponer la junta para el lunes?|Mohli bychom poradu odložit na pondělí? (junta = mex. porada)
+        Te lo entrego a más tardar el miércoles.|Předám ti to nejpozději ve středu.
+        Esta semana tengo la agenda llena.|Tenhle týden mám diář plný.
+        ¿Me lo podría repetir con otras palabras?|Mohl byste mi to zopakovat jinými slovy?
+        Quedo atento a sus comentarios.|Budu čekat na vaše připomínky. (v e-mailu)`) },
 
       { name: 'Bydlení a domácnost', items: T(`
-        Busco un departamento amueblado.|Hledám zařízený byt.
-        ¿Están incluidos los servicios?|Jsou v tom zahrnuté energie?
-        ¿Cuánto hay que dejar de depósito?|Kolik se skládá kauce?
-        El calentador no funciona.|Nefunguje ohřívač vody.
-        Hay una fuga de agua en el baño.|V koupelně teče voda.
-        ¿Me puede mandar a alguien para arreglarlo?|Můžete mi poslat někoho, kdo to opraví?
-        Los vecinos hacen mucho ruido.|Sousedi dělají velký hluk.
-        ¿Te toca sacar la basura?|Jsi na řadě s vynášením odpadků?
-        Hoy me toca cocinar a mí.|Dneska je řada na mně s vařením.
-        ¿Dónde se tira el reciclaje?|Kam se hází tříděný odpad?
-        Se fue la luz.|Vypadl proud.
-        Me mudo el mes que viene.|Příští měsíc se stěhuju.`) },
+        Busco un cuarto cerca del centro.|Hledám pokoj blízko centra.
+        ¿La renta incluye agua y luz?|Je v nájmu voda a elektřina?
+        ¿Cuántos meses de depósito piden?|Kolik měsíců kauce požadujete?
+        La estufa no enciende.|Sporák nejde zapnout.
+        Hay una gotera en el techo.|Ze stropu kape voda.
+        ¿Cuándo puede venir el plomero?|Kdy může přijít instalatér? (plomero = mex. instalatér)
+        El vecino de arriba hace fiestas seguido.|Soused nahoře často pořádá večírky.
+        ¿A quién le toca lavar los platos hoy?|Kdo má dnes řadu s mytím nádobí?
+        Esta noche yo preparo la cena.|Dnes večer vařím já.
+        ¿Dónde están los contenedores de basura?|Kde jsou kontejnery na odpad?
+        Nos quedamos sin luz toda la tarde.|Celé odpoledne jsme byli bez proudu.
+        El próximo mes cambio de departamento.|Příští měsíc měním byt.`) },
 
       { name: 'Slovní spojení se slovesy', items: T(`
-        tener en cuenta|brát v úvahu
-        echar un vistazo|mrknout se (na co)
-        llevarse una sorpresa|být překvapený
-        tomar en serio|brát vážně
-        hacer el ridículo|udělat ze sebe hlupáka
-        dar por hecho|brát jako samozřejmost
-        echar a perder|zkazit
-        quedarse con las ganas|nechat si zajít chuť
-        sacar provecho|vytěžit (z čeho)
-        poner en marcha|spustit; uvést do chodu
-        cambiar de opinión|změnit názor
-        hacer las maletas|sbalit si kufry
-        dar las gracias|poděkovat
-        llevar la contraria|odporovat (komu)
-        romper el hielo|prolomit ledy`) },
+        darse cuenta de algo|uvědomit si něco
+        echar la culpa a alguien|svádět vinu na někoho
+        llevarse bien con alguien|vycházet s někým dobře
+        guardar silencio|mlčet
+        hacer un esfuerzo|vynaložit úsilí
+        dar a conocer|zveřejnit; dát ve známost
+        echarse para atrás|ustoupit; rozmyslet si to (mex.)
+        quedarse sin dinero|zůstat bez peněz
+        sacar conclusiones|vyvozovat závěry
+        poner en duda|zpochybňovat
+        cambiar de tema|změnit téma
+        hacer un viaje|podniknout cestu
+        dar un consejo|dát radu
+        llevar a cabo|uskutečnit; provést
+        romper una promesa|porušit slib`) },
 
       { name: 'Společenské situace', items: T(`
-        ¡Cuánto tiempo sin verte!|Dlouho jsme se neviděli!
-        ¿Qué ha sido de tu vida?|Co je u tebe nového?
-        ¿Qué tal te va en el trabajo?|Jak se ti daří v práci?
-        Pasa, estás en tu casa.|Pojď dál, chovej se jako doma.
-        ¿Te sirvo algo de tomar?|Můžu ti nabídnout něco k pití?
-        Gracias, estoy bien así.|Díky, nic nepotřebuju.
-        ¡Buen provecho!|Dobrou chuť!
-        Me tengo que ir, se me hace tarde.|Musím jít, už je pozdě.
-        Saluda a tu familia de mi parte.|Pozdravuj ode mě rodinu.
-        ¡Que te diviertas!|Užij si to!
-        ¡Que te mejores!|Brzy se uzdrav!
-        Tenemos que vernos más seguido.|Musíme se vídat častěji.`) },
+        ¡Hace años que no nos vemos!|Roky jsme se neviděli!
+        ¿En qué andas últimamente?|Co v poslední době děláš?
+        ¿Cómo te ha ido en tu nuevo empleo?|Jak se ti daří v novém zaměstnání?
+        Siéntete como en tu casa.|Chovej se jako doma.
+        ¿Quieres que te prepare un café?|Chceš, abych ti připravil kávu?
+        Te lo agradezco, pero ya comí.|Děkuju, ale už jsem jedl.
+        ¡Salud!|Na zdraví! (při přípitku i po kýchnutí)
+        Ya se me hizo tarde, me voy.|Už je pozdě, jdu.
+        Mándale saludos a tu mamá.|Pozdravuj maminku.
+        ¡Pásala muy bien!|Užij si to moc!
+        ¡Cuídate mucho!|Opatruj se moc!
+        A ver cuándo nos volvemos a reunir.|Snad se brzy zase sejdeme.`) },
     ],
   });
 })();

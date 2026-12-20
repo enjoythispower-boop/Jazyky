@@ -5,131 +5,131 @@
   JZ.add('ru', 'a1', {
     phrases: [
       { name: 'Seznámení', items: T(`
-        Как вас зову́т?|Jak se jmenujete?
-        Отку́да вы?|Odkud jste?
-        Я из Че́хии.|Jsem z Česka.
-        Чем вы занима́етесь?|Co děláte? (čím se zabýváte)
-        Вы говори́те по-англи́йски?|Mluvíte anglicky?
-        Я немно́го говорю́ по-ру́сски.|Mluvím trochu rusky.
-        Ско́лько вам лет?|Kolik je vám let?
-        Мне три́дцать лет.|Je mi třicet let.
-        Э́то мой друг.|Tohle je můj kamarád.
-        Я здесь в пе́рвый раз.|Jsem tu poprvé.
-        Рад познако́миться!|Rád vás poznávám!
-        Дава́й на «ты»?|Budeme si tykat?`) },
+        Здра́вствуйте!|Dobrý den! (formálně)
+        Меня́ зову́т Э́рик.|Jmenuji se Erik.
+        А как ва́ше и́мя?|A jaké je vaše jméno?
+        Я живу́ в Пра́ге.|Bydlím v Praze.
+        Вы живёте здесь?|Bydlíte tady?
+        Я студе́нт.|Jsem student.
+        Я рабо́таю учи́телем.|Pracuji jako učitel.
+        Вы зна́ете неме́цкий язы́к?|Umíte německy?
+        Я то́лько учу́сь говори́ть по-ру́сски.|Teprve se učím mluvit rusky.
+        Мне два́дцать семь лет.|Je mi dvacet sedm let.
+        Э́то моя́ сестра́.|Tohle je moje sestra.
+        О́чень прия́тно познако́миться!|Moc mě těší! (při seznámení)`) },
 
       { name: 'V kavárně a restauraci', items: T(`
-        Мо́жно меню́?|Můžu dostat jídelní lístek?
-        Что вы посове́туете?|Co byste doporučil?
-        Я бу́ду суп и сала́т.|Dám si polévku a salát.
-        Мне, пожа́луйста, ко́фе с молоко́м.|Pro mě kávu s mlékem, prosím.
-        Чай без са́хара.|Čaj bez cukru.
-        Э́то о́строе?|Je to pálivé?
-        Я не ем мя́со.|Nejím maso.
-        Ещё воды́, пожа́луйста.|Ještě vodu, prosím.
-        О́чень вку́сно, спаси́бо!|Moc dobré, děkuju!
-        Счёт, пожа́луйста.|Účet, prosím.
-        Мо́жно ка́ртой?|Můžu platit kartou?
-        Здесь свобо́дно?|Je tu volno?
-        Сда́чи не на́до.|Drobné si nechte.`) },
+        У вас есть свобо́дный сто́лик?|Máte volný stolek?
+        Мо́жно сесть у окна́?|Můžu si sednout k oknu?
+        Принеси́те, пожа́луйста, меню́.|Přineste prosím jídelní lístek.
+        Како́й суп сего́дня?|Jaká polévka je dnes?
+        Я хочу́ заказа́ть па́сту.|Chci si objednat těstoviny.
+        Мне сала́т без лу́ка, пожа́луйста.|Pro mě salát bez cibule, prosím.
+        Ко́фе без молока́, пожа́луйста.|Kávu bez mléka, prosím.
+        Мо́жно стака́н воды́?|Můžu dostat sklenici vody?
+        В э́том блю́де есть пе́рец?|Je v tomhle jídle pepř?
+        Я не ем ры́бу.|Nejím ryby.
+        Принеси́те ещё оди́н чай, пожа́луйста.|Přineste prosím ještě jeden čaj.
+        Рассчита́йте нас, пожа́луйста.|Účet pro nás, prosím.
+        Вы принима́ете ка́рты?|Berete karty?`) },
 
       { name: 'V obchodě', items: T(`
-        Ско́лько э́то сто́ит?|Kolik to stojí?
-        Да́йте, пожа́луйста, э́то.|Dejte mi tohle, prosím.
-        Покажи́те, пожа́луйста.|Ukažte mi to, prosím.
-        У вас есть вода́?|Máte vodu?
-        Э́то сли́шком до́рого.|To je moc drahé.
-        Мо́жно приме́рить?|Můžu si to vyzkoušet?
-        Есть разме́р побо́льше?|Máte o číslo větší?
-        Я возьму́ э́то.|Vezmu si to.
-        Где ка́сса?|Kde je pokladna?
-        Паке́т ну́жен?|Potřebujete tašku?
-        Нет, спаси́бо, я про́сто смотрю́.|Ne, díky, jen se dívám.
-        Во ско́лько вы закрыва́етесь?|V kolik zavíráte?`) },
+        Что э́то тако́е?|Co je tohle?
+        Ско́лько сто́ит э́та ку́ртка?|Kolik stojí tahle bunda?
+        Покажи́те мне э́ти ту́фли.|Ukažte mi tyhle boty.
+        У вас есть хлеб?|Máte chleba?
+        Да́йте мне буты́лку воды́.|Dejte mi láhev vody.
+        Мне ну́жен разме́р ме́ньше.|Potřebuju menší velikost.
+        Мо́жно посмотре́ть э́то бли́же?|Můžu si to prohlédnout zblízka?
+        Э́то мне подхо́дит.|Tohle mi sedí.
+        Где здесь приме́рочная?|Kde je tu zkušební kabinka?
+        Я заплачу́ нали́чными.|Zaplatím hotově.
+        Во ско́лько открыва́ется магази́н?|V kolik otevírá obchod?
+        Спаси́бо, мне ничего́ не ну́жно.|Děkuju, nic nepotřebuju.`) },
 
       { name: 'Cesta a doprava', items: T(`
-        Как пройти́ к ста́нции метро́?|Jak se dostanu ke stanici metra?
-        Где остано́вка авто́буса?|Kde je autobusová zastávka?
-        Э́то далеко́?|Je to daleko?
-        Иди́те пря́мо, пото́м напра́во.|Jděte rovně, pak doprava.
-        Э́то ря́дом.|To je kousek odsud.
-        Како́й авто́бус идёт в центр?|Který autobus jede do centra?
-        Где купи́ть биле́т?|Kde si koupím jízdenku?
-        Оди́н биле́т до Москвы́, пожа́луйста.|Jednu jízdenku do Moskvy, prosím.
-        Когда́ отхо́дит по́езд?|Kdy odjíždí vlak?
-        Вы сейча́с выхо́дите?|Vystupujete teď?
-        Я заблуди́лся.|Zabloudil jsem.
-        Остано́вите здесь, пожа́луйста.|Zastavte tady, prosím.`) },
+        Где нахо́дится вокза́л?|Kde je nádraží?
+        Как дойти́ до це́нтра?|Jak dojdu do centra?
+        Э́та у́лица ведёт к мо́рю?|Vede tahle ulice k moři?
+        Поверни́те нале́во за мосто́м.|Zahněte doleva za mostem.
+        До ста́нции ещё далеко́?|Je to ještě daleko ke stanici?
+        На како́м авто́бусе е́хать в аэропо́рт?|Kterým autobusem se jede na letiště?
+        Биле́ты продаю́тся здесь?|Prodávají se jízdenky tady?
+        Мне ну́жен биле́т до Каза́ни.|Potřebuju jízdenku do Kazaně.
+        По́езд уже́ ушёл?|Už vlak odjel?
+        Вы выхо́дите на сле́дующей остано́вке?|Vystupujete na příští zastávce?
+        Я не зна́ю э́тот го́род.|Neznám tohle město.
+        Остано́вите у сле́дующего перекрёстка, пожа́луйста.|Zastavte prosím u příští křižovatky.`) },
 
       { name: 'V hotelu', items: T(`
-        У меня́ бронь.|Mám rezervaci.
-        У вас есть свобо́дные номера́?|Máte volné pokoje?
-        Ско́лько сто́ит но́мер на одну́ ночь?|Kolik stojí pokoj na jednu noc?
-        За́втрак включён?|Je snídaně v ceně?
-        Во ско́лько за́втрак?|V kolik je snídaně?
-        Како́й паро́ль от вай-фа́я?|Jaké je heslo na wifi?
-        В но́мере нет горя́чей воды́.|V pokoji neteče teplá voda.
-        Не рабо́тает кондиционе́р.|Nefunguje klimatizace.
-        Мо́жно оста́вить ве́щи?|Můžu si tu nechat věci?
-        Мо́жно ещё одно́ полоте́нце?|Můžu dostat ještě jeden ručník?
-        Вы́зовите, пожа́луйста, такси́.|Zavolejte mi prosím taxi.
-        Я уезжа́ю за́втра у́тром.|Odjíždím zítra ráno.`) },
+        Здра́вствуйте, у меня́ зака́зан но́мер.|Dobrý den, mám objednaný pokoj.
+        Есть но́мер на две но́чи?|Máte pokoj na dvě noci?
+        Ско́лько сто́ит но́мер с за́втраком?|Kolik stojí pokoj se snídaní?
+        За́втрак подаю́т в рестора́не?|Podává se snídaně v restauraci?
+        Где нахо́дится лифт?|Kde je výtah?
+        Напиши́те паро́ль от интерне́та.|Napište mi heslo na internet.
+        В ва́нной нет полоте́нец.|V koupelně nejsou ručníky.
+        Телеви́зор не включа́ется.|Televize se nezapíná.
+        Мо́жно оста́вить чемода́н здесь до ве́чера?|Můžu si tu nechat kufr do večera?
+        Принеси́те ещё одну́ поду́шку, пожа́луйста.|Přineste prosím ještě jeden polštář.
+        Как заказа́ть такси́ на у́тро?|Jak si objednám taxi na ráno?
+        Во ско́лько ну́жно вы́ехать из но́мера?|V kolik musím opustit pokoj?`) },
 
       { name: 'Když nerozumím', items: T(`
-        Говори́те, пожа́луйста, ме́дленнее.|Mluvte prosím pomaleji.
-        Я не по́нял.|Nerozuměl jsem.
-        Что э́то зна́чит?|Co to znamená?
-        Как э́то по-ру́сски?|Jak se to řekne rusky?
-        Как э́то пи́шется?|Jak se to píše?
-        Напиши́те, пожа́луйста.|Napište mi to, prosím.
-        Я пло́хо говорю́ по-ру́сски.|Mluvím špatně rusky.
-        Я учу́ ру́сский язы́к.|Učím se rusky.
-        Вы меня́ понима́ете?|Rozumíte mi?
-        Как вы сказа́ли?|Jak jste to říkal?
-        Извини́те, я не расслы́шал.|Promiňte, přeslechl jsem to.
-        Что вы име́ете в виду́?|Co tím myslíte?`) },
+        Повтори́те, пожа́луйста, ещё раз.|Zopakujte to prosím ještě jednou.
+        Я не всё по́нял.|Nerozuměl jsem všemu.
+        Что зна́чит э́то сло́во?|Co znamená tohle slovo?
+        Как сказа́ть э́то по-че́шски?|Jak se to řekne česky?
+        Прочита́йте э́то по бу́квам.|Přečtěte to po písmenkách.
+        Покажи́те э́то на ка́рте.|Ukažte mi to na mapě.
+        Я то́лько начина́ю учи́ть ру́сский.|Teprve začínám učit se rusky.
+        Говори́те про́стыми слова́ми, пожа́луйста.|Mluvte prosím jednoduše.
+        Вы мо́жете написа́ть э́то?|Můžete to napsat?
+        Я слы́шал, но не по́нял.|Slyšel jsem to, ale nerozuměl.
+        Объясни́те ещё раз, пожа́луйста.|Vysvětlete to prosím ještě jednou.
+        Э́то сло́во но́вое для меня́.|Tohle slovo je pro mě nové.`) },
 
       { name: 'Prosby, díky a omluvy', items: T(`
-        Помоги́те, пожа́луйста!|Pomozte mi, prosím!
-        Мо́жно вас попроси́ть?|Můžu vás o něco poprosit?
-        Вы не могли́ бы мне помо́чь?|Nemohl byste mi pomoct?
-        Большо́е спаси́бо!|Děkuju moc!
-        Спаси́бо за по́мощь.|Děkuju za pomoc.
-        Спаси́бо, вы о́чень любе́зны.|Děkuju, jste moc laskav.
-        Извини́те за опозда́ние.|Promiňte, že jdu pozdě.
-        Прости́, я не хоте́л.|Promiň, nechtěl jsem.
-        Ничего́, всё норма́льно.|To nic, všechno v pohodě.
-        Бу́дьте добры́, да́йте соль.|Buďte tak laskav, podejte sůl.
-        Здесь за́нято?|Je tu obsazeno?
-        Разреши́те пройти́.|Dovolte, abych prošel.`) },
+        Подержи́те дверь, пожа́луйста.|Podržte prosím dveře.
+        Мо́жно зада́ть вопро́с?|Můžu se na něco zeptat?
+        Не могли́ бы вы откры́ть окно́?|Nemohl byste otevřít okno?
+        Огро́мное спаси́бо за всё!|Obrovské díky za všechno!
+        Благодарю́ вас от всей души́.|Děkuju vám z celého srdce.
+        Вы мне о́чень помогли́.|Moc jste mi pomohl.
+        Извини́те, что я опозда́л.|Promiňte, že jsem přišel pozdě.
+        Прости́те меня́, пожа́луйста.|Odpusťte mi, prosím.
+        Не беспоко́йтесь, ничего́ стра́шного.|Nedělejte si starosti, nic se nestalo.
+        Переда́йте, пожа́луйста, хлеб.|Podejte prosím chleba.
+        Мо́жно сесть ря́дом с ва́ми?|Můžu si sednout vedle vás?
+        Пропусти́те меня́, пожа́луйста.|Pusťte mě prosím projít.`) },
 
       { name: 'Schůzky a plány', items: T(`
-        Что ты де́лаешь ве́чером?|Co děláš večer?
-        Дава́й встре́тимся за́втра.|Sejdeme se zítra.
-        Где встре́тимся?|Kde se sejdeme?
-        Дава́й в семь у метро́.|Tak v sedm u metra.
-        Хорошо́, договори́лись.|Dobře, platí.
-        Пойдём в кино́?|Půjdeme do kina?
-        Сего́дня не могу́.|Dneska nemůžu.
-        Извини́, я опа́здываю.|Promiň, mám zpoždění.
-        Я уже́ иду́.|Už jdu.
-        Я на ме́сте.|Už jsem na místě.
-        Позвони́ мне по́сле рабо́ты.|Zavolej mi po práci.
-        Мне пора́.|Musím jít.`) },
+        У тебя́ есть пла́ны на ве́чер?|Máš plány na večer?
+        Дава́й встре́тимся в суббо́ту.|Sejdeme se v sobotu.
+        Встре́тимся у входа́ в парк?|Sejdeme se u vchodu do parku?
+        В во́семь ве́чера тебе́ удо́бно?|Hodí se ti v osm večer?
+        Договори́лись, до за́втра!|Platí, tak zítra!
+        Пойдём гуля́ть по го́роду?|Půjdeme se projít po městě?
+        У меня́ сего́дня мно́го дел.|Dnes mám hodně práce.
+        Я задержу́сь на де́сять мину́т.|Zdržím se o deset minut.
+        Я уже́ вы́шел из до́ма.|Už jsem vyšel z domu.
+        Я жду тебя́ у кафе́.|Čekám na tebe u kavárny.
+        Напиши́ мне ве́чером.|Napiš mi večer.
+        Мне уже́ ну́жно идти́.|Už musím jít.`) },
 
       { name: 'Každý den', items: T(`
-        Я встаю́ в семь часо́в.|Vstávám v sedm hodin.
-        Я иду́ на рабо́ту.|Jdu do práce.
-        Я уже́ до́ма.|Už jsem doma.
-        Я о́чень уста́л.|Jsem hrozně unavený.
-        Я хочу́ есть.|Mám hlad.
-        Я хочу́ пить.|Mám žízeň.
-        Како́й сего́дня день?|Jaký je dnes den?
-        Ско́лько сейча́с вре́мени?|Kolik je hodin?
-        Сего́дня хоро́шая пого́да.|Dnes je hezky.
-        На у́лице хо́лодно.|Venku je zima.
-        У меня́ нет вре́мени.|Nemám čas.
-        Мне ну́жно в магази́н.|Musím do obchodu.`) },
+        Я просыпа́юсь в во́семь.|Probouzím se v osm.
+        Я е́ду на рабо́ту на метро́.|Jedu do práce metrem.
+        Я верну́лся домо́й по́здно.|Vrátil jsem se domů pozdě.
+        Я хочу́ спать.|Chce se mi spát.
+        Я гото́влю за́втрак до́ма.|Připravuju snídani doma.
+        Я пью ко́фе у́тром.|Ráno piju kávu.
+        Сего́дня понеде́льник?|Je dnes pondělí?
+        Уже́ во́семь часо́в?|Už je osm hodin?
+        Сего́дня идёт дождь.|Dnes prší.
+        На у́лице ве́трено.|Venku fouká vítr.
+        У меня́ сего́дня выходно́й.|Dnes mám volno.
+        Мне ну́жно купи́ть проду́кты.|Musím koupit potraviny.`) },
     ],
   });
 })();

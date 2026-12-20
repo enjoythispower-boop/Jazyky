@@ -1,5 +1,5 @@
 // Síť má přednost, ale když neodpoví do pár sekund (slabý signál), použije se uložená verze
-const CACHE = 'jazyky-v29';
+const CACHE = 'jazyky-v30';
 const DATA = [
   'core', 'es', 'ru', 'es/a2-slova', 'es/b1-slova', 'es/b1-slova2', 'es/b1-vety', 'es/b1-vety2', 'es/b1-vety3',
   'es/b1-texty', 'es/b1-texty2', 'es/b1-texty3', 'es/b1-texty4', 'es/b1-dokumenty', 'es/b1-gramatika', 'es/b1-gramatika2', 'es/b1-gramatika3',

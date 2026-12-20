@@ -5,314 +5,314 @@
   JZ.add('ru', 'a2', {
     vocab: [
       { name: 'Sport a volný čas', words: T(`
-        занима́ться спо́ртом|sportovat
-        трениро́вка|trénink
-        тре́нер|trenér
-        кома́нда|tým
-        матч|zápas
-        вы́играть|vyhrát
-        проигра́ть|prohrát
-        счёт ма́тча|skóre zápasu
-        боле́ть за|fandit (komu)
-        боле́льщик|fanoušek
-        бассе́йн|bazén
-        спортза́л|posilovna
-        лы́жи|lyže
-        коньки́|brusle
-        ката́ться на велосипе́де|jezdit na kole
-        ходи́ть в похо́д|chodit na túry
-        рыба́лка|rybaření
-        соревнова́ние|závod; soutěž
-        чемпиона́т|mistrovství
-        йо́га|jóga
-        заря́дка|ranní rozcvička
-        увлече́ние|záliba; koníček`) },
+        футбо́л|fotbal
+        хокке́й|hokej
+        баскетбо́л|basketbal
+        волейбо́л|volejbal
+        те́ннис|tenis
+        бокс|box
+        бег|běh
+        пла́вание|plavání
+        велоспо́рт|cyklistika
+        лы́жный спорт|lyžování
+        сноубо́рд|snowboard
+        скалола́зание|lezectví
+        гимна́стика|gymnastika
+        атле́тика|atletika
+        мяч|míč
+        воро́та|branka; brána
+        гол|gól
+        ничья́|remíza
+        побе́да|vítězství
+        пораже́ние|porážka
+        меда́ль|medaile
+        ку́бок|pohár (trofej)`) },
 
       { name: 'Kultura a umění', words: T(`
-        иску́сство|umění
-        карти́на|obraz
-        вы́ставка карти́н|výstava obrazů
-        галере́я|galerie
-        бале́т|balet
-        о́пера|opera
-        спекта́кль|představení
-        актёр|herec
-        актри́са|herečka
-        режиссёр|režisér
-        писа́тель|spisovatel
-        поэ́т|básník
-        стихи́|básně; verše
-        рома́н|román
-        расска́з|povídka
-        ска́зка|pohádka
-        пе́сня|píseň
-        певе́ц|zpěvák
-        певи́ца|zpěvačka
-        гру́ппа|skupina; kapela
-        сце́на|jeviště; scéna
-        биле́т в теа́тр|lístek do divadla
-        антра́кт|přestávka (v divadle)
-        аплоди́ровать|tleskat`) },
+        теа́тр|divadlo
+        кино́|kino; film
+        фильм|film
+        мультфи́льм|kreslený film
+        сериа́л|seriál
+        конце́рт|koncert
+        музе́й|muzeum
+        библиоте́ка|knihovna
+        кни́га|kniha
+        журна́л|časopis
+        газе́та|noviny
+        му́зыка|hudba
+        гита́ра|kytara
+        пиани́но|klavír; piano
+        скри́пка|housle
+        бараба́ны|bicí; bubny
+        та́нец|tanec
+        танцева́ть|tancovat
+        петь|zpívat
+        фотографи́ровать|fotografovat
+        фотогра́фия|fotografie
+        ску́льптура|socha; sochařství
+        архите́ктор|architekt
+        диза́йн|design`) },
 
       { name: 'Příroda a počasí', words: T(`
-        кли́мат|podnebí
-        прогно́з пого́ды|předpověď počasí
-        со́лнечно|slunečno
-        о́блачно|oblačno
-        па́смурно|zataženo
-        дождли́вый|deštivý
-        гроза́|bouřka
-        мо́лния|blesk
-        гром|hrom
-        ра́дуга|duha
-        сугро́б|závěj
-        лёд|led
-        ве́тер ду́ет|fouká vítr
-        поте́плело|oteplilo se
-        похолода́ло|ochladilo se
-        жара́|vedro
-        вла́жный|vlhký
-        сухо́й|suchý
-        тайга́|tajga
-        степь|step
-        пусты́ня|poušť
-        боло́то|bažina
-        водопа́д|vodopád
-        доли́на|údolí
-        вулка́н|sopka`) },
+        приро́да|příroda
+        дере́во|strom
+        цвето́к|květina
+        трава́|tráva
+        лист|list
+        ве́тка|větev
+        ко́рень|kořen
+        сосна́|borovice
+        берёза|bříza
+        дуб|dub
+        живо́тное|zvíře
+        ло́шадь|kůň
+        медве́дь|medvěd
+        волк|vlk
+        лиса́|liška
+        пти́ца|pták
+        ба́бочка|motýl
+        пчела́|včela
+        скала́|skála
+        ка́мень|kámen
+        снег|sníh
+        дождь|déšť
+        о́блако|oblak
+        со́лнце|slunce
+        моро́з|mráz`) },
 
       { name: 'Technika a internet', words: T(`
-        ноутбу́к|notebook
-        смартфо́н|chytrý telefon
-        заря́дка для телефо́на|nabíječka
-        батаре́йка|baterie
-        сеть|síť
-        сайт|webová stránka
-        ссы́лка|odkaz
-        электро́нная по́чта|e-mail
-        сообще́ние|zpráva
-        написа́ть в мессендже́ре|napsat přes messenger
-        скача́ть|stáhnout
-        загрузи́ть|nahrát
-        удали́ть|smazat
-        сохрани́ть|uložit
-        нажа́ть|zmáčknout
-        паро́ль от вай-фа́я|heslo k wifi
-        аккау́нт|účet (na webu)
-        приложе́ние|aplikace
-        видеозвоно́к|videohovor
-        экра́н|obrazovka
-        клавиату́ра|klávesnice
-        включи́ть|zapnout
-        вы́ключить|vypnout`) },
+        компью́тер|počítač
+        планше́т|tablet
+        при́нтер|tiskárna
+        нау́шники|sluchátka
+        ка́мера|kamera; fotoaparát
+        микрофо́н|mikrofon
+        дина́мик|reproduktor
+        ка́бель|kabel
+        ада́птер|adaptér
+        фле́шка|flash disk
+        жёсткий диск|pevný disk
+        па́пка|složka
+        файл|soubor
+        докуме́нт|dokument
+        страни́ца|stránka
+        по́иск|vyhledávání
+        настро́йки|nastavení
+        обновле́ние|aktualizace
+        сбой|porucha; výpadek
+        интерне́т|internet
+        онла́йн|online
+        ви́део|video
+        сни́мок|fotografie; snímek`) },
 
       { name: 'Obchody a služby', words: T(`
-        универма́г|obchodní dům
-        торго́вый центр|nákupní centrum
-        отде́л|oddělení
-        приме́рочная|zkušební kabinka
-        приме́рить|vyzkoušet si (oblečení)
-        подойти́ по разме́ру|padnout (velikostí)
-        поме́ньше|o něco menší
-        побо́льше|o něco větší
-        чек|účtenka
-        гара́нтия|záruka
-        верну́ть това́р|vrátit zboží
-        обменя́ть|vyměnit
-        беспла́тно|zdarma
-        распрода́жа|výprodej
-        парикма́херская|kadeřnictví
-        постри́чься|nechat se ostříhat
-        химчи́стка|čistírna
-        ремо́нт|oprava; rekonstrukce
-        почини́ть|opravit
-        обме́н валю́ты|směnárna
-        курс валю́ты|kurz měny
-        снять де́ньги|vybrat peníze
-        банкома́т|bankomat
-        креди́тная ка́рта|kreditní karta
-        о́чередь|fronta`) },
+        магази́н|obchod; prodejna
+        суперма́ркет|supermarket
+        пека́рня|pekárna
+        оде́жда|oblečení
+        о́бувь|obuv
+        разме́р|velikost
+        цвет|barva
+        це́на|cena
+        ски́дка|sleva
+        нали́чные|hotovost
+        опла́та ка́ртой|platba kartou
+        сда́ча|vrácené peníze; drobné
+        кошелёк|peněženka
+        паке́т|igelitová taška; balíček
+        корзи́на|košík
+        теле́жка|nákupní vozík
+        консульта́нт|prodavač; poradce (v obchodě)
+        возвра́т|vrácení
+        самовы́воз|osobní odběr
+        по́чта|pošta
+        посы́лка|balík; zásilka
+        письмо́|dopis
+        конве́рт|obálka
+        ма́рка|známka
+        банк|banka`) },
 
       { name: 'Pocity a emoce', words: T(`
-        чу́вство|pocit
-        настрое́ние|nálada
-        хоро́шее настрое́ние|dobrá nálada
-        удивля́ться|divit se
-        удивлён / удивлена́|překvapený / překvapená
-        обижа́ться|urážet se
-        оби́жен / оби́жена|uražený / uražená
-        волнова́ться|mít obavy; být nervózní
-        беспоко́иться|dělat si starosti
-        боя́ться|bát se
-        серди́ться|zlobit se
-        ра́доваться|radovat se
-        стесня́ться|stydět se
-        наде́яться|doufat
-        уста́лость|únava
-        одино́чество|samota
-        споко́йствие|klid
-        зави́довать|závidět
-        жале́ть|litovat
-        горди́ться|být hrdý
-        интере́с|zájem
-        ску́ка|nuda
-        страх|strach
-        не́нависть|nenávist`) },
+        ра́дость|radost
+        грусть|smutek
+        сча́стье|štěstí
+        любо́вь|láska
+        дру́жба|přátelství
+        благода́рность|vděčnost
+        удивле́ние|překvapení; údiv
+        разочарова́ние|zklamání
+        стыд|stud; hanba
+        вина́|vina
+        жа́лость|lítost
+        за́висть|závist
+        ре́вность|žárlivost
+        оби́да|urážka; křivda
+        злость|zlost
+        гнев|hněv
+        облегче́ние|úleva
+        удово́льствие|potěšení; požitek
+        любопы́тство|zvědavost
+        тоска́|stesk; melancholie
+        беспоко́йство|neklid; obavy
+        волне́ние|rozrušení; nervozita
+        бо́дрость|svěžest; čilost
+        весе́лье|veselí; zábava`) },
 
       { name: 'Čas a frekvence', words: T(`
-        неда́вно|nedávno
-        давно́|dávno; dlouho
-        сра́зу|hned
-        наконе́ц|konečně
-        зате́м|poté
-        раз в неде́лю|jednou týdně
-        два ра́за в ме́сяц|dvakrát měsíčně
-        че́рез час|za hodinu
-        час наза́д|před hodinou
-        на про́шлой неде́ле|minulý týden
-        на сле́дующей неде́ле|příští týden
-        в про́шлом году́|loni
-        в э́том году́|letos
-        в бу́дущем году́|příští rok
-        полчаса́|půl hodiny
-        че́тверть часа́|čtvrt hodiny
-        сего́дня у́тром|dnes ráno
-        за́втра ве́чером|zítra večer
-        в выходны́е|o víkendu`) },
+        сего́дня|dnes
+        за́втра|zítra
+        вчера́|včera
+        сейча́с|teď; nyní
+        пото́м|pak; potom
+        ра́ньше|dříve
+        по́зже|později
+        ско́ро|brzy
+        уже́|už
+        ещё|ještě
+        то́лько что|právě teď
+        одна́жды|jednou; kdysi
+        иногда́|někdy
+        ча́сто|často
+        ре́дко|zřídka
+        обы́чно|obvykle
+        всегда́|vždy
+        никогда́|nikdy
+        ка́ждый день|každý den`) },
 
       { name: 'Spojky a příslovce', words: T(`
-        хотя́|i když
-        так как|protože; jelikož
-        что́бы|aby
-        е́сли бы|kdyby
-        когда́ (spojka)|když
-        всё ещё|stále ještě
-        пока́ не|dokud ne
-        как то́лько|jakmile
-        зато́|zato
-        одна́ко|avšak
-        кро́ме того́|kromě toho
-        к сожале́нию|bohužel
-        к сча́стью|naštěstí
-        по-мо́ему|podle mě
-        наве́рное|asi; pravděpodobně
-        вообще́|vůbec; obecně
-        совсе́м|úplně
-        почти́|skoro
-        вдруг|najednou
-        сно́ва|znovu`) },
+        и|a
+        но|ale
+        и́ли|nebo
+        потому́ что|protože
+        поэ́тому|proto
+        е́сли|jestli; pokud
+        как|jak; jako
+        что|že; co
+        кто|kdo
+        где|kde
+        куда́|kam
+        отку́да|odkud
+        почему́|proč
+        заче́м|nač; za jakým účelem
+        ско́лько|kolik
+        како́й|jaký
+        тако́й|takový
+        друго́й|jiný; druhý
+        тот же|tentýž; stejný
+        то́же|také; též`) },
 
       { name: 'Užitečné fráze', words: T(`
-        Как пройти́ к…?|Jak se dostanu k…?
-        Не подска́жете…?|Neporadíte mi…?
-        Мо́жно вас спроси́ть?|Můžu se vás zeptat?
-        Всё в поря́дке.|Všechno je v pořádku.
-        Ничего́ стра́шного.|To nic. / Nic se neděje.
-        Бу́дьте добры́…|Buďte tak laskav…
-        С удово́льствием!|S radostí!
-        Договори́лись!|Dohodnuto!
-        Жаль.|Škoda.
-        Я не про́тив.|Nemám nic proti.
-        Мне всё равно́.|Je mi to jedno.
-        Как жаль!|To je škoda!
-        Не мо́жет быть!|To není možné!
-        Ну и что?|No a co?
-        Как здо́рово!|To je skvělé!
-        С Но́вым го́дом!|Šťastný nový rok!
-        Счастли́вого пути́!|Šťastnou cestu!
-        Уда́чи!|Hodně štěstí!
-        Береги́ себя́!|Dávej na sebe pozor!
-        Пока́, до за́втра!|Uvidíme se zítra!
-        Переда́й приве́т…|Pozdravuj…`) },
+        До́брое у́тро!|Dobré ráno!
+        До́брый день!|Dobrý den!
+        До́брый ве́чер!|Dobrý večer!
+        Споко́йной но́чи!|Dobrou noc!
+        Как дела́?|Jak se máš? / Jak se máte?
+        У меня́ всё хорошо́.|Mám se dobře.
+        Спаси́бо большо́е!|Mockrát děkuji!
+        Пожа́луйста.|Prosím; není zač
+        Прости́те.|Promiňte.
+        Я не понима́ю.|Nerozumím.
+        Повтори́те, пожа́луйста.|Zopakujte to prosím.
+        Говори́те ме́дленнее.|Mluvte pomaleji.
+        Что э́то зна́чит?|Co to znamená?
+        Как э́то сказа́ть по-ру́сски?|Jak se to řekne rusky?
+        Мне нужна́ по́мощь.|Potřebuji pomoc.
+        Вы́зовите ско́рую!|Zavolejte záchranku!
+        Где нахо́дится…?|Kde se nachází…?
+        Ско́лько э́то сто́ит?|Kolik to stojí?
+        Я потеря́лся. / Я потеря́лась.|Ztratil jsem se. / Ztratila jsem se.
+        Подожди́те мину́тку.|Počkejte chvilku.
+        До встре́чи!|Na shledanou!`) },
 
       { name: 'Jaký je? (další přídavná jména)', words: T(`
-        удо́бный|pohodlný
-        неудо́бный|nepohodlný
-        поле́зный|užitečný
-        вре́дный|škodlivý
-        опа́сный|nebezpečný
-        безопа́сный|bezpečný
-        изве́стный|známý; slavný
-        знамени́тый|slavný
-        обы́чный|obyčejný
-        стра́нный|zvláštní; divný
-        гро́мкий|hlasitý
-        я́ркий|jasný; výrazný
-        прохла́дный|chladný (příjemně)
-        мя́гкий|měkký
-        твёрдый|tvrdý
-        све́жий|čerstvý
-        по́здний|pozdní
-        ра́нний|raný; časný
-        бы́вший|bývalý
-        сле́дующий|následující; příští`) },
+        ва́жный|důležitý
+        ну́жный|potřebný
+        возмо́жный|možný
+        невозмо́жный|nemožný
+        тру́дный|obtížný; těžký
+        лёгкий|lehký; snadný
+        просто́й|jednoduchý; prostý
+        сло́жный|složitý
+        интере́сный|zajímavý
+        ску́чный|nudný
+        краси́вый|krásný; hezký
+        прия́тный|příjemný
+        неприя́тный|nepříjemný
+        вку́сный|chutný
+        невку́сный|nechutný
+        чи́стый|čistý
+        гря́зный|špinavý
+        све́тлый|světlý
+        тёмный|tmavý
+        широ́кий|široký`) },
 
       { name: 'Ruská realita', words: T(`
-        да́ча|chata; dača
-        ба́ня|lázeň (sauna)
-        самова́р|samovar
-        матрёшка|matrjoška
-        пирожки́|pirožky
-        квас|kvas
-        щи|zelňačka (šči)
-        борщ|boršč
-        сала́т оливье́|salát Olivier
-        гре́чка|pohanka
-        сме́тана|zakysaná smetana
-        тво́рог|tvaroh
-        варе́нье|zavařenina
-        ёлка|vánoční stromek
-        Дед Моро́з|Děda Mráz
-        Ма́сленица|Masopust
-        электри́чка|příměstský vlak
-        маршру́тка|maršrutka (minibus)
-        коммуна́лка|společný byt
-        хрущёвка|panelák (chruščovka)
-        подъе́зд|vchod (do paneláku)
-        ба́бушка на ла́вочке|babička na lavičce
-        тост|přípitek
-        За здоро́вье!|Na zdraví! (přípitek)`) },
+        Кремль|Kreml
+        Кра́сная пло́щадь|Rudé náměstí
+        Но́вый год|Nový rok
+        Рождество́|Vánoce
+        Па́сха|Velikonoce
+        блины́|bliny; palačinky
+        пельме́ни|pelmeně
+        варе́ники|vareniky
+        винегре́т|vinegret (salát)
+        холоде́ц|huspenina
+        окро́шка|okroška (studená polévka)
+        рассо́льник|rassolnik (polévka)
+        соля́нка|soljanka
+        шашлы́к|šašlik
+        чебуре́к|čeburek
+        хачапу́ри|chačapuri
+        плов|plov
+        кефи́р|kefír
+        ря́женка|rjaženka
+        сгущёнка|slazené kondenzované mléko
+        икра́|kaviár
+        во́бла|vobla (sušená ryba)
+        та́пки|pantofle; bačkory
+        ва́ленки|válenky (plstěné boty)`) },
 
       { name: 'Domácnost a den', words: T(`
-        убира́ться|uklízet
-        пылесо́сить|vysávat
-        стира́ть|prát
-        гла́дить|žehlit
-        мыть посу́ду|mýt nádobí
-        выноси́ть му́сор|vynášet odpadky
-        ходи́ть за поку́пками|chodit nakupovat
-        полива́ть цветы́|zalévat květiny
-        гото́вить у́жин|vařit večeři
-        накрыва́ть на стол|prostírat stůl
-        стира́льная маши́на|pračka
-        пылесо́с|vysavač
-        у́тюг|žehlička
-        посудомо́ечная маши́на|myčka
-        розе́тка|zásuvka
-        ла́мпочка|žárovka
-        кран|kohoutek
-        ключ от кварти́ры|klíč od bytu
-        замо́к|zámek (na dveřích)
-        сосе́ди све́рху|sousedé shora
-        пла́та за кварти́ру|nájemné
-        снима́ть кварти́ру|pronajímat si byt
-        переезжа́ть|stěhovat se
-        ремо́нт кварти́ры|rekonstrukce bytu
-        ую́тный|útulný`) },
+        кварти́ра|byt
+        ко́мната|pokoj
+        ку́хня|kuchyně
+        спа́льня|ložnice
+        гости́ная|obývací pokoj
+        прихо́жая|předsíň
+        балко́н|balkon
+        окно́|okno
+        дверь|dveře
+        пол|podlaha
+        потоло́к|strop
+        стена́|stěna; zeď
+        дива́н|pohovka
+        ковёр|koberec
+        што́ры|závěsy
+        посу́да|nádobí
+        шва́бра|mop
+        ве́ник|koště; smeták
+        сово́к|lopatka (na smetí)
+        му́сор|odpadky; smetí
+        пыль|prach
+        грязь|špína; bláto
+        поря́док|pořádek
+        беспоря́док|nepořádek
+        дома́шние дела́|domácí práce`) },
 
       { name: 'Zrádná slova II', words: T(`
-        чёрствый|okoralý; bezcitný
-        вонь|smrad
-        позо́р|hanba; ostuda
-        ла́вка|krámek; lavice
-        пыта́ться|snažit se; pokoušet se
-        на́глый|drzý
-        прили́чный|slušný; pořádný
-        ли́чный|osobní
-        ведро́|kbelík
-        заво́д|továrna
-        я́года|bobule; lesní plod
-        ла́ска|něha; laskavost`) },
+        ро́дина|vlast; ne rodina
+        уро́дливый|ošklivý; ne úrodný
+        плодоро́дный|úrodný
+        за́пах|vůně i zápach
+        лук|cibule; luk
+        луг|louka
+        свет|světlo; svět
+        мир|svět; mír
+        поко́й|klid; ne pokoj
+        внима́ние|pozornost; pozor
+        разгово́р|rozhovor; povídání
+        хозя́ин|majitel; hostitel`) },
     ],
   });
 })();

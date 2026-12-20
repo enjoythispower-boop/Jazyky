@@ -5,322 +5,322 @@
   JZ.add('es', 'b1', {
     vocab: [
       { name: 'Ubytování a hostel', words: T(`
-        el dormitorio compartido|společný pokoj (v hostelu)
-        la litera|palanda
-        el casillero|skříňka (na zámek)
-        el candado|visací zámek
-        la sábana|prostěradlo
-        la almohada|polštář
-        la toalla|ručník
-        la cobija (LatAm) / la manta|deka
-        el ventilador|větrák
-        el aire acondicionado|klimatizace
-        el agua caliente|teplá voda
-        el baño compartido|společná koupelna
-        hacer el check-in|ubytovat se
-        registrarse|zapsat se; registrovat se
-        el huésped|host (v hotelu)
-        la recepción|recepce
-        el mosquitero|moskytiéra
-        el desayuno incluido|snídaně v ceně
-        la tarifa|sazba; cena
-        cancelar|zrušit
-        disponible|volný; k dispozici
-        lleno/a|plný; obsazený
-        ruidoso/a|hlučný
-        tranquilo/a|klidný
-        la estancia|pobyt`) },
+        la cama|postel
+        el colchón|matrace
+        el cuarto privado|soukromý pokoj
+        la llave|klíč
+        la tarjeta de acceso|přístupová karta
+        la planta baja|přízemí
+        el ascensor / el elevador (LatAm)|výtah
+        la escalera|schodiště; žebřík
+        el balcón|balkon
+        la terraza|terasa
+        la cocina compartida|společná kuchyně
+        la sala común|společenská místnost
+        el jardín|zahrada
+        la piscina / la alberca (MX)|bazén
+        el depósito|záloha; vratná kauce
+        pagar por adelantado|zaplatit předem
+        incluir|zahrnovat
+        la vista al mar|výhled na moře
+        cerca del centro|blízko centra
+        el barrio|čtvrť
+        el agua potable|pitná voda
+        la ducha|sprcha
+        el inodoro|záchod; toaleta
+        el papel higiénico|toaletní papír
+        el jabón|mýdlo`) },
 
 
       { name: 'Telefon a internet', words: T(`
-        el celular (LatAm) / el móvil|mobil
-        el cargador|nabíječka
-        la batería|baterie
-        cargar el celular|nabít mobil
-        la señal|signál
-        la red|síť
-        la contraseña|heslo
-        conectarse|připojit se
-        descargar|stáhnout
-        subir una foto|nahrát fotku
-        mandar un mensaje|poslat zprávu
-        colgar|zavěsit
-        la computadora (LatAm) / el ordenador|počítač
-        la pantalla|obrazovka
-        el chip / la tarjeta SIM|SIM karta
-        recargar saldo|dobít kredit
-        los datos|data (mobilní)
-        la aplicación|aplikace
-        funcionar|fungovat
-        borrar|smazat
-        guardar|uložit
-        el teclado|klávesnice
-        la tableta|tablet
-        estar descompuesto/a (MX)|být rozbitý; nefungovat`) },
+        el teléfono|telefon
+        la llamada|hovor
+        el número de teléfono|telefonní číslo
+        el mensaje de texto|textová zpráva
+        el correo electrónico|e-mail
+        el usuario / la usuaria|uživatel; uživatelka
+        iniciar sesión|přihlásit se
+        cerrar sesión|odhlásit se
+        la conexión|připojení; spojení
+        sin conexión|bez připojení
+        el wifi|wifi
+        la velocidad|rychlost
+        lento/a|pomalý
+        rápido/a|rychlý
+        la memoria|paměť
+        el archivo|soubor
+        el enlace|odkaz
+        el sitio web|webová stránka
+        la búsqueda|vyhledávání
+        la actualización|aktualizace
+        los audífonos (LatAm)|sluchátka
+        el cable|kabel
+        el adaptador|adaptér; redukce
+        la cobertura|pokrytí signálem`) },
 
 
       { name: 'Povaha a vlastnosti', words: T(`
-        simpático/a|sympatický; milý
-        antipático/a|nesympatický
-        trabajador/a|pracovitý
-        perezoso/a / flojo/a (LatAm)|líný
-        generoso/a|štědrý
-        tacaño/a|lakomý
-        tolerante|tolerantní
-        terco/a|tvrdohlavý
-        paciente|trpělivý
-        impaciente|netrpělivý
-        honesto/a|poctivý
-        mentiroso/a|prolhaný
-        educado/a|zdvořilý; slušně vychovaný
-        grosero/a|hrubý; sprostý
-        gracioso/a|vtipný
-        serio/a|vážný
-        valiente|statečný
-        miedoso/a|bojácný
-        tranquilo/a / relajado/a|klidný; v pohodě
-        nervioso/a|nervózní
-        celoso/a|žárlivý
-        responsable|zodpovědný
-        despistado/a|roztržitý
-        curioso/a|zvědavý`) },
+        listo/a|chytrý; připravený
+        inteligente|inteligentní
+        creativo/a|kreativní
+        sociable|společenský
+        callado/a|tichý; mlčenlivý
+        hablador/a|hovorný; upovídaný
+        ordenado/a|pořádkumilovný
+        desordenado/a|nepořádný
+        puntual|dochvilný
+        sincero/a|upřímný
+        directo/a|přímý
+        amigable|přátelský
+        egoísta|sobecký
+        envidioso/a|závistivý
+        humilde|skromný; pokorný
+        ambicioso/a|cílevědomý; ambiciózní
+        independiente|samostatný; nezávislý
+        flexible|flexibilní; přizpůsobivý
+        estricto/a|přísný
+        comprensivo/a|chápavý
+        sensible|citlivý
+        práctico/a|praktický
+        aventurero/a|dobrodružný
+        cuidadoso/a|opatrný; pečlivý`) },
 
       { name: 'Čas a frekvence', words: T(`
-        anoche|včera večer; včera v noci
-        anteayer|předevčírem
-        pasado mañana|pozítří
-        el mes que viene|příští měsíc
-        dentro de dos días|za dva dny
-        hace una hora|před hodinou
-        desde|od (časově)
-        hasta|až do
-        durante|během
-        a tiempo|včas
-        pronto|brzy (za chvíli)
-        ahorita (MX)|hned; za chvilku
-        casi nunca|skoro nikdy
-        a menudo|často
-        de vez en cuando|občas
-        dos veces por semana|dvakrát týdně
-        mientras tanto|mezitím
-        al rato (MX)|za chvíli; později`) },
+        hoy|dnes
+        ayer|včera
+        mañana|zítra; ráno
+        la semana pasada|minulý týden
+        la semana que viene|příští týden
+        el año pasado|minulý rok
+        el próximo año|příští rok
+        temprano|brzy
+        siempre|vždy
+        nunca|nikdy
+        a veces|někdy; občas
+        cada día|každý den
+        una vez|jednou
+        otra vez|znovu; ještě jednou
+        tarde|pozdě; odpoledne
+        de inmediato|okamžitě
+        el fin de semana|víkend
+        la medianoche|půlnoc`) },
 
       { name: 'Volný čas a sport', words: T(`
-        el tiempo libre|volný čas
-        salir de fiesta / ir de carrete (CL)|jít pařit
-        el partido|zápas
-        el equipo|tým; vybavení
-        el gol|gól
-        perder|prohrát; ztratit
-        empatar|remizovat
-        bucear|potápět se
-        surfear|surfovat
-        hacer senderismo|chodit na túry
-        escalar|lézt; šplhat
-        andar en bici|jezdit na kole
-        la entrada|vstupenka; vstup
-        la serie|seriál
-        aburrido/a|nudný; znuděný
-        divertirse|bavit se
-        aburrirse|nudit se
-        el pasatiempo|koníček
-        la novela|román
-        la natación|plavání
-        el resultado|výsledek
-        hacer ejercicio|cvičit; sportovat
-        la cancha|hřiště (sportovní)
-        la carrera|závod; studium (obor)`) },
+        el deporte|sport
+        el fútbol|fotbal
+        el baloncesto / el básquetbol (LatAm)|basketbal
+        el béisbol|basebal
+        la pelota|míč; míček
+        el estadio|stadion
+        el árbitro / la árbitra|rozhodčí
+        el aficionado / la aficionada|fanoušek; fanynka
+        el campeonato|mistrovství; šampionát
+        la liga|liga
+        entrenar|trénovat
+        el entrenamiento|trénink
+        correr|běhat
+        caminar|chodit pěšky; procházet se
+        nadar|plavat
+        la playa|pláž
+        tomar el sol|opalovat se
+        la fogata|táborák
+        bailar|tančit
+        cantar|zpívat
+        tocar la guitarra|hrát na kytaru
+        el concierto|koncert
+        el cine|kino
+        la película|film`) },
 
       { name: 'Kultura a památky', words: T(`
-        las ruinas|ruiny; zříceniny
-        el templo|chrám
-        la pirámide|pyramida
-        el sitio arqueológico|archeologické naleziště
-        la catedral|katedrála
-        el convento|klášter
-        la época colonial|koloniální doba
-        los indígenas / los pueblos originarios|domorodí obyvatelé
-        el idioma|jazyk (řeč)
-        la costumbre|zvyk
-        la tradición|tradice
-        la fiesta patronal|slavnost patrona (obce)
-        el Día de Muertos|Den mrtvých (MX)
-        la artesanía|řemeslné výrobky
-        el tejido|tkanina; tkaní
-        la exposición|výstava
-        la obra de arte|umělecké dílo
-        el pintor / la pintora|malíř; malířka
-        el siglo|století
-        la guerra|válka
-        la independencia|nezávislost
-        el presidente / la presidenta|prezident; prezidentka
-        el guía / la guía|průvodce; průvodkyně
-        la visita guiada|prohlídka s průvodcem
-        construir|stavět`) },
+        la historia|historie; příběh
+        el museo|muzeum
+        la plaza principal|hlavní náměstí
+        el centro histórico|historické centrum
+        la iglesia|kostel
+        la capilla|kaple
+        el palacio|palác
+        el castillo|hrad; zámek
+        la fortaleza|pevnost
+        el puente|most
+        la muralla|hradby
+        el monumento|památka; pomník
+        la estatua|socha
+        la pintura|malba; obraz
+        la escultura|socha; sochařství
+        la música tradicional|tradiční hudba
+        la danza|tanec
+        el festival|festival
+        la celebración|oslava
+        el desfile|průvod; přehlídka
+        la religión|náboženství
+        el pueblo|vesnice; městečko; lid
+        la capital|hlavní město
+        el gobierno|vláda
+        la cerámica|keramika`) },
 
       { name: 'Úřady, banka a bezpečnost', words: T(`
-        la visa|vízum
-        el sello|razítko
-        la migración|imigrační úřad; pasová kontrola
-        el formulario|formulář
-        llenar un formulario|vyplnit formulář
-        firmar|podepsat
-        la embajada|velvyslanectví
-        la comisaría|policejní stanice
-        la denuncia|trestní oznámení
-        robar|ukrást; okrást
-        el robo|krádež
-        el ladrón / la ladrona|zloděj; zlodějka
-        perder la cartera|ztratit peněženku
-        el billetero / la cartera|peněženka
-        la tarjeta de crédito|kreditní karta
-        bloquear la tarjeta|zablokovat kartu
-        retirar dinero|vybrat peníze
-        la comisión|poplatek; provize
-        cambiar dinero|směnit peníze
-        la casa de cambio|směnárna
-        ¡Cuidado!|Pozor!
-        ¡Auxilio! / ¡Socorro!|Pomoc!
-        peligroso/a|nebezpečný`) },
+        el documento|doklad; dokument
+        la identificación|průkaz totožnosti; identifikace
+        el permiso|povolení
+        el trámite|úřední vyřízení; formalita
+        el policía / la policía|policista; policistka
+        la patrulla|hlídka; policejní vůz
+        el delito|trestný čin
+        la víctima|oběť
+        el testigo / la testigo|svědek; svědkyně
+        el banco|banka
+        el cajero automático|bankomat
+        la tarjeta de débito|debetní karta
+        el límite de retiro|limit výběru
+        la clave|PIN; heslo
+        el saldo|zůstatek
+        la transferencia|převod
+        depositar|vložit peníze
+        el tipo de cambio|směnný kurz
+        la divisa|deviza; zahraniční měna
+        el seguro de viaje|cestovní pojištění
+        la emergencia|nouzová situace
+        evitar|vyhýbat se
+        la copia del pasaporte|kopie pasu`) },
 
 
       { name: 'Ve městě a na silnici', words: T(`
-        el colectivo (AR) / la combi (MX)|městský autobus; dodávka
-        el andén|nástupiště
-        la línea|linka
-        el boleto sencillo|jednosměrná jízdenka
-        bajarse|vystoupit
-        subirse|nastoupit
-        el pasaje (LatAm)|jízdné; jízdenka
-        el taxímetro|taxametr
-        la gasolinera|benzínka
-        la gasolina / la nafta (AR)|benzín
-        el estacionamiento|parkoviště
-        estacionar|zaparkovat
-        el tráfico / el tránsito|doprava; provoz
-        el atasco / el embotellamiento|zácpa
-        el peatón|chodec
-        la acera / la banqueta (MX) / la vereda (AR)|chodník
-        la avenida|třída; bulvár
-        la glorieta / la rotonda|kruhový objezd
-        el semáforo en rojo|červená na semaforu
-        la multa|pokuta`) },
+        la calle|ulice
+        la cuadra (LatAm)|blok domů; úsek ulice
+        la luz verde|zelená na semaforu
+        el paso peatonal|přechod pro chodce
+        la parada de taxis|stanoviště taxi
+        pedir un taxi|objednat si taxi
+        el chofer (LatAm)|řidič
+        el precio fijo|pevná cena
+        el punto de referencia|orientační bod
+        la zona|zóna; oblast
+        el centro|centrum
+        las afueras|okraj města
+        la autopista|dálnice
+        la curva|zatáčka
+        el bache|výtluk
+        el tope (MX)|zpomalovací práh
+        el carril|jízdní pruh
+        la licencia de manejo (MX)|řidičský průkaz
+        la placa (LatAm)|poznávací značka
+        la llanta ponchada (MX)|píchnutá pneumatika`) },
 
       { name: 'Slovesa každodenního života', words: T(`
-        llevar|nést; mít na sobě; brát s sebou
-        dejar|nechat; přestat
-        sacar|vytáhnout; vyndat
-        intentar|zkusit
-        lograr|dokázat; dosáhnout
-        responder / contestar|odpovědět
-        explicar|vysvětlit
-        recordar|pamatovat si; připomenout
-        decidir|rozhodnout se
-        elegir|vybrat si
-        cambiar|změnit; vyměnit
-        quedarse|zůstat
-        llegar tarde|přijít pozdě
-        pasar|projít; stát se; strávit (čas)
-        conseguir|sehnat; získat
-        resolver|vyřešit`) },
+        abrir|otevřít
+        cerrar|zavřít
+        poner|dát; položit
+        quitar|odstranit; sundat
+        traer|přinést; přivézt
+        enviar|poslat
+        recibir|dostat; přijmout
+        buscar|hledat
+        encontrar|najít; potkat
+        empezar / comenzar|začít
+        terminar|skončit; dokončit
+        seguir|pokračovat; následovat
+        detenerse|zastavit se
+        esperar|čekat; doufat
+        ayudar|pomoci
+        necesitar|potřebovat`) },
 
       { name: 'Konverzační reakce', words: T(`
-        ¿En serio?|Vážně?
-        ¡No me digas!|Nepovídej!
-        ¡Qué pena! / ¡Qué lástima!|To je škoda!
-        ¡Qué suerte!|To je štěstí!
-        ¡Qué horror!|To je hrůza!
-        No pasa nada.|To nic. / Nevadí.
-        No te preocupes.|Neboj se. / Nedělej si starosti.
-        Depende.|Záleží na tom.
-        Tienes razón.|Máš pravdu.
-        No estoy de acuerdo.|Nesouhlasím.
-        ¿Qué tal te fue?|Jak to šlo? / Jak ses měl?
-        ¿Cómo que no?|Jak to, že ne?
-        Ya veo.|Aha. / Chápu.
-        Mmm, a ver…|Hmm, uvidíme… / Ukaž…
-        Bueno…|No… / Dobře…
-        Oye, …|Hele, …
-        Mira, …|Podívej, …
-        ¡Buen viaje!|Šťastnou cestu!
-        ¡Que te vaya bien!|Ať se ti daří!
-        ¡Felicidades!|Gratuluju!
-        Con permiso.|S dovolením.
-        Disculpa la molestia.|Promiň, že obtěžuju.
-        Me da gusto (LatAm).|Těší mě. / Mám radost.
-        ¡Ánimo!|Hlavu vzhůru!`) },
+        ¡Claro!|Jasně!
+        ¡Perfecto!|Perfektní!
+        ¡Genial!|Skvělé!
+        ¡Increíble!|Neuvěřitelné!
+        ¡Qué bueno!|To je dobře!
+        ¡Qué mal!|To je špatně!
+        ¡Suerte!|Hodně štěstí!
+        ¡Salud!|Na zdraví!
+        ¡Provecho! (MX)|Dobrou chuť!
+        Perdón.|Promiňte.
+        Lo siento.|Je mi to líto.
+        Muchas gracias.|Mockrát děkuji.
+        De nada.|Není zač.
+        ¿De verdad?|Opravdu?
+        ¿Seguro?|Určitě?
+        ¿Y luego?|A potom?
+        ¡Vamos!|Jdeme; pojďme!
+        ¡Espérame!|Počkej na mě!
+        ¡Apúrate! (LatAm)|Pospěš si!
+        Cálmate.|Uklidni se.
+        No hay problema.|Není problém.
+        Está bien.|Dobře; je to v pořádku.
+        Yo también.|Já také.
+        Yo tampoco.|Já také ne.`) },
 
       { name: 'Latinskoamerické výrazy', words: T(`
-        chévere (CO, VE) / bacán (CL, PE)|skvělý; super
-        padre (MX) / copado (AR)|super; parádní
-        la plata (LatAm)|peníze
-        el carro (LatAm) / el auto|auto
-        el departamento (LatAm)|byt
-        el bondi (AR)|autobus (hovorově)
-        tomar (LatAm)|vzít; pít; jet (autobusem)
-        ¿Mande? (MX)|Prosím? (když jsem neslyšel)
-        ¿Qué onda? (MX)|Jak to jde? / Co se děje?
-        ¡Órale! (MX)|Jasně! / Páni!
-        ¡Che! (AR)|Hele! / Hej!
-        el chamo / la chama (VE)|kluk; holka
-        el pibe / la piba (AR)|kluk; holka
-        el cuate (MX)|kámoš
-        la chamba (MX, PE)|práce (hovorově)
-        estar crudo/a (MX)|mít kocovinu
-        la guagua (CU, PR)|autobus
-        la guagua (CL, BO)|miminko
-        al toque (AR, PE)|hned; okamžitě
-        ¡Qué rico!|To je dobrota!
-        ¡Ya!|Jasně! / Hotovo! / Dost!
-        ¿Cachai? (CL)|Chápeš?
-        vos (AR, UY)|ty (argentinsky)
-        el boliche (AR)|klub; diskotéka
-        de una (CO)|jasně; hned`) },
+        el chamaco / la chamaca (MX)|dítě; kluk; holka
+        el morro / la morra (MX)|kluk; holka hovorově
+        la neta (MX)|pravda; fakt
+        ¡No manches! (MX)|To snad ne; no nekecej!
+        ¡Sale! (MX)|Dobře; platí!
+        el antro (MX)|bar; klub
+        la chela (MX)|pivo hovorově
+        la torta (MX)|sendvič v Mexiku
+        la fonda (MX)|malá levná restaurace
+        el tianguis (MX)|pouliční trh
+        la tienda de abarrotes (MX)|obchod s potravinami
+        el pesero (MX)|městský mikrobus
+        la colonia (MX)|městská čtvrť
+        el zócalo (MX)|hlavní náměstí
+        el malecón|nábřeží; promenáda u moře
+        el subte (AR)|metro v Buenos Aires
+        el kiosco (AR)|trafika; malý obchod
+        la pulpería (Centroamérica)|malý vesnický obchod
+        la hamaca|houpací síť
+        la finca|farma; statek
+        el cenote (MX)|cenote; zatopená jeskyně
+        el compa (MX)|kámoš
+        chido/a (MX)|super; skvělý
+        buena onda (MX)|fajn; v pohodě
+        hacer paro (MX)|pomoci; udělat laskavost`) },
 
       { name: 'Příroda a výlety', words: T(`
-        el terremoto|zemětřesení
-        el volcán|sopka
-        la selva|džungle; prales
-        el cerro|kopec
-        el sendero|stezka
-        la cascada|vodopád
-        el amanecer|svítání
-        el atardecer|západ slunce
-        la temporada de lluvias|období dešťů
-        húmedo|vlhký
-        la orilla|břeh
-        el glaciar|ledovec
-        el cóndor|kondor
-        la ballena|velryba
-        el tiburón|žralok
-        el loro|papoušek
-        la cueva|jeskyně
-        el mirador|vyhlídka
-        acampar|kempovat; stanovat
-        la carpa (LatAm) / la tienda de campaña|stan`) },
+        el río|řeka
+        el lago|jezero
+        el mar|moře
+        la costa|pobřeží
+        la isla|ostrov
+        la montaña|hora
+        el valle|údolí
+        el bosque|les
+        el desierto|poušť
+        la arena|písek
+        la roca|skála; kámen
+        el árbol|strom
+        la flor|květina
+        la mariposa|motýl
+        el mosquito|komár
+        la serpiente|had
+        el mono|opice
+        la tormenta|bouřka
+        la nube|mrak
+        la linterna|baterka; svítilna`) },
 
       { name: 'Vaření a domácnost', words: T(`
-        el fregadero|dřez
-        el enchufe|zásuvka
-        la olla|hrnec
-        la sartén|pánev
-        pelar|loupat
-        hervir|vařit (vodu); vřít
-        freír|smažit
-        el sabor|chuť
-        la merienda|svačina
-        frito/a|smažený
-        crudo/a|syrový
-        la licuadora|mixér
-        el microondas|mikrovlnka
-        la lavadora|pračka
-        lavar la ropa|prát prádlo
-        tender la ropa|pověsit prádlo
-        planchar|žehlit
-        barrer|zametat
-        trapear (LatAm)|vytírat (podlahu)
-        el foco (MX) / la bombilla|žárovka
-        el grifo / la canilla (AR)|kohoutek`) },
+        la cocina|kuchyně; vaření
+        el refrigerador / el refri (MX)|lednice
+        la estufa (LatAm)|sporák
+        el horno|trouba
+        el plato|talíř; jídlo
+        el vaso|sklenice
+        la taza|hrnek; šálek
+        la cuchara|lžíce
+        el tenedor|vidlička
+        el cuchillo|nůž
+        cortar|krájet; řezat
+        mezclar|míchat; smíchat
+        agregar|přidat
+        el ingrediente|ingredience
+        la sal|sůl
+        el azúcar|cukr
+        el aceite|olej
+        los frijoles (MX)|fazole
+        el aguacate / la palta (AR, CL, PE)|avokádo
+        el tomate / el jitomate (MX)|rajče
+        picante|pálivý; ostrý`) },
 
     ],
   });

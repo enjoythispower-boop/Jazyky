@@ -5,186 +5,186 @@
   JZ.add('es', 'b1', {
     phrases: [
       { name: 'Seznámení a první hovor', items: T(`
-        ¿De dónde eres?|Odkud jsi?
-        Soy de la República Checa.|Jsem z České republiky.
-        Mucho gusto, ¿cómo te llamas?|Těší mě, jak se jmenuješ?
-        ¿A qué te dedicas?|Čím se živíš?
-        ¿Cuánto tiempo llevas aquí?|Jak dlouho už tu jsi?
-        Llevo dos semanas viajando.|Cestuju už dva týdny.
-        ¿Es tu primera vez en México?|Jsi v Mexiku poprvé?
-        Hablo un poco de español.|Mluvím trochu španělsky.
-        ¿Hace mucho que vives aquí?|Bydlíš tu už dlouho?
-        ¿Qué me recomiendas visitar por aquí?|Co mi tady doporučíš navštívit?
-        Me está encantando el viaje.|Cesta mě moc baví.
-        ¿Nos tomamos una foto?|Vyfotíme se spolu?
-        Fue un placer conocerte.|Rád jsem tě poznal.
-        Nos vemos por ahí.|Tak se někde uvidíme.`) },
+        ¿De qué parte de México eres?|Z které části Mexika jsi?
+        Nací en la República Checa.|Narodil jsem se v České republice.
+        Mi nombre es Erik, encantado.|Jmenuju se Erik, těší mě.
+        ¿En qué trabajas?|Co děláš za práci?
+        ¿Desde cuándo estás en la ciudad?|Od kdy jsi ve městě?
+        Llegué la semana pasada.|Přijel jsem minulý týden.
+        Es la primera vez que vengo a este país.|Jsem v téhle zemi poprvé.
+        Estoy aprendiendo español desde hace unos meses.|Učím se španělsky pár měsíců.
+        ¿Vives aquí o solo estás de visita?|Bydlíš tu, nebo jsi tu jen na návštěvě?
+        ¿Qué lugares no me puedo perder?|Jaká místa nesmím vynechat?
+        Hasta ahora todo me ha gustado mucho.|Zatím se mi všechno moc líbilo.
+        ¿Me tomas una foto, por favor?|Vyfotíš mě, prosím?
+        Me dio gusto platicar contigo.|Rád jsem si s tebou popovídal. (platicar = mex. povídat si)
+        Espero que nos volvamos a ver.|Doufám, že se zase uvidíme.`) },
 
       { name: 'V restauraci a kavárně', items: T(`
-        Una mesa para dos, por favor.|Stůl pro dva, prosím.
-        ¿Nos trae la carta, por favor?|Přinesete nám jídelní lístek, prosím?
-        ¿Qué me recomienda?|Co byste mi doporučil?
-        Para mí, el menú del día.|Pro mě denní menu.
-        ¿Qué lleva este plato?|Co je v tomhle jídle?
-        Sin picante, por favor.|Nepálivé, prosím.
-        No como carne, ¿qué me puede ofrecer?|Nejím maso, co mi můžete nabídnout?
-        ¿Me puede traer un vaso de agua?|Můžete mi přinést sklenici vody?
-        Está riquísimo.|Je to výborné.
-        La cuenta, por favor.|Účet, prosím.
-        ¿Puedo pagar con tarjeta?|Můžu platit kartou?
-        ¿Está incluida la propina?|Je v tom zahrnuté spropitné?
-        ¿Me lo puede empacar para llevar?|Můžete mi to zabalit s sebou?
-        Todo estuvo muy rico, gracias.|Všechno bylo moc dobré, díky.`) },
+        Somos dos, ¿hay mesa disponible?|Jsme dva, máte volný stůl?
+        ¿Podemos ver el menú?|Můžeme se podívat na jídelní lístek?
+        ¿Cuál es la especialidad de la casa?|Jaká je specialita podniku?
+        Quisiera probar los tacos al pastor.|Chtěl bych ochutnat tacos al pastor.
+        ¿Este platillo trae queso?|Je v tomhle jídle sýr?
+        ¿Me lo puede preparar sin chile?|Můžete mi to připravit bez chilli?
+        ¿Tienen opciones vegetarianas?|Máte vegetariánské možnosti?
+        ¿Nos trae dos aguas frescas, por favor?|Přinesete nám dvě agua fresca, prosím? (mex. ovocné nápoje)
+        La comida está deliciosa.|Jídlo je vynikající.
+        ¿Nos cobra, por favor?|Zaplatíme, prosím.
+        ¿Aceptan tarjeta de crédito?|Berete kreditní kartu?
+        ¿El servicio ya viene incluido?|Je obsluha už započítaná?
+        ¿Me pone lo que sobró en un recipiente?|Zabalíte mi zbytek do krabičky?
+        Gracias, comí muy bien.|Díky, najedl jsem se moc dobře.`) },
 
       { name: 'V obchodě a na trhu', items: T(`
-        ¿Cuánto cuesta esto?|Kolik tohle stojí?
-        ¿Cuánto es en total?|Kolik to dělá celkem?
-        Solo estoy mirando, gracias.|Jen se dívám, díky.
-        ¿Lo tiene en otra talla?|Máte to v jiné velikosti?
-        ¿Me lo puedo probar?|Můžu si to vyzkoušet?
-        Me queda grande.|Je mi to velké.
-        Me lo llevo.|Vezmu si to.
-        ¿Me hace un descuento?|Dáte mi slevu?
-        Está un poco caro para mí.|Je to na mě trochu drahé.
-        ¿Me da medio kilo de tomates?|Dáte mi půl kila rajčat?
-        ¿Tiene cambio de quinientos?|Rozměníte mi pětistovku?
-        No tengo efectivo.|Nemám hotovost.
-        ¿Me da una bolsa, por favor?|Dáte mi tašku, prosím?
-        ¿A qué hora cierran?|V kolik zavíráte?`) },
+        ¿Qué precio tiene esta mochila?|Jakou cenu má tenhle batoh?
+        ¿Cuánto le debo en total?|Kolik vám celkem dlužím?
+        Nada más estoy viendo, gracias.|Jen se rozhlížím, díky.
+        ¿Tienen esta camisa en talla mediana?|Máte tuhle košili ve velikosti M?
+        ¿Dónde están los probadores?|Kde jsou zkušební kabinky?
+        Me queda un poco apretado.|Je mi to trochu těsné.
+        Me quedo con este.|Nechám si tenhle.
+        ¿Cuál es su mejor precio?|Jaká je vaše nejlepší cena? (při smlouvání na trhu)
+        Se me hace demasiado caro.|Přijde mi to moc drahé.
+        ¿Me vende un kilo de aguacates?|Prodáte mi kilo avokád?
+        ¿Tiene cambio para un billete de doscientos?|Máte nazpět na dvousetpesovku?
+        Solo traigo tarjeta.|Mám u sebe jen kartu.
+        ¿Me lo pone en una bolsa?|Dáte mi to do tašky?
+        ¿Abren también los domingos?|Máte otevřeno i v neděli?`) },
 
       { name: 'Na cestě a v dopravě', items: T(`
-        ¿Cómo llego al centro?|Jak se dostanu do centra?
-        ¿Está lejos de aquí?|Je to odsud daleko?
-        ¿Se puede ir caminando?|Dá se tam dojít pěšky?
-        Siga derecho dos cuadras.|Jděte dva bloky rovně.
-        Está a la vuelta de la esquina.|Je to hned za rohem.
-        ¿Qué autobús va al aeropuerto?|Který autobus jede na letiště?
-        ¿Dónde compro el boleto?|Kde si koupím jízdenku?
-        ¿Este autobús pasa por el centro?|Jede tenhle autobus přes centrum?
-        ¿Me avisa cuando lleguemos?|Řeknete mi, až tam budeme?
-        Me bajo en la próxima.|Vystupuju na příští.
-        ¿Cuánto cuesta el pasaje?|Kolik stojí jízdné?
-        ¿Cuánto me cobra hasta el centro?|Kolik si řeknete do centra? (taxi)
-        ¿A qué hora sale el último autobús?|V kolik jede poslední autobus?
-        Me perdí, ¿me puede ayudar?|Zabloudil jsem, můžete mi pomoct?`) },
+        ¿Por dónde se llega a la terminal?|Kudy se dostanu na autobusový terminál?
+        ¿Queda muy lejos caminando?|Je to pěšky hodně daleko?
+        ¿Puedo llegar a pie desde aquí?|Dostanu se tam odtud pěšky?
+        Cruce la calle y siga derecho.|Přejděte ulici a pokračujte rovně.
+        Está justo enfrente de la iglesia.|Je to přímo naproti kostelu.
+        ¿Qué ruta pasa por la central de autobuses?|Která linka jede přes autobusové nádraží?
+        ¿Dónde venden los boletos para Oaxaca?|Kde prodávají jízdenky do Oaxacy?
+        ¿Esta ruta va hacia el centro histórico?|Jede tahle linka do historického centra?
+        ¿Me puede avisar dónde bajarme?|Můžete mi říct, kde mám vystoupit?
+        Bajo aquí, por favor.|Tady vystupuju, prosím. (v autobuse nebo taxi)
+        ¿Cuánto cuesta el boleto de ida?|Kolik stojí jednosměrná jízdenka?
+        ¿Cuánto sale el viaje al aeropuerto?|Na kolik vyjde cesta na letiště? (taxi)
+        ¿Cada cuánto pasa el metrobús?|Jak často jezdí metrobús?
+        Creo que me equivoqué de calle.|Myslím, že jsem se spletl v ulici.`) },
 
       { name: 'Ubytování', items: T(`
-        Tengo una reservación para esta noche.|Mám rezervaci na dnešní noc.
-        ¿Tienen habitaciones libres?|Máte volné pokoje?
-        ¿Cuánto cuesta la noche?|Kolik stojí jedna noc?
-        ¿El desayuno está incluido?|Je v tom snídaně?
-        ¿A qué hora hay que dejar la habitación?|Do kolika musím uvolnit pokoj?
-        ¿Cuál es la contraseña del wifi?|Jaké je heslo k wifi?
-        ¿Puedo dejar la mochila aquí?|Můžu si tu nechat batoh?
-        No hay agua caliente.|Neteče teplá voda.
-        El aire acondicionado no funciona.|Nefunguje klimatizace.
-        ¿Me puede dar otra toalla?|Můžete mi dát další ručník?
-        Quisiera quedarme una noche más.|Rád bych zůstal ještě jednu noc.
-        ¿Me puede pedir un taxi?|Můžete mi zavolat taxi?`) },
+        Tengo reservada una cama en un dormitorio.|Mám rezervované lůžko ve společném pokoji.
+        ¿Les queda algún cuarto para hoy?|Zbyl vám nějaký pokoj na dnešek?
+        ¿Cuál es el precio por noche?|Jaká je cena za noc?
+        ¿Incluye el desayuno en la tarifa?|Je snídaně zahrnuta v ceně?
+        ¿A qué hora es la salida?|V kolik je check-out?
+        ¿Me puede compartir la clave del wifi?|Můžete mi dát heslo k wifi?
+        ¿Puedo guardar mi equipaje hasta la tarde?|Můžu si tu nechat zavazadla do odpoledne?
+        La regadera solo da agua fría.|Ve sprše teče jen studená voda. (regadera = mex. sprcha)
+        El ventilador hace mucho ruido.|Ventilátor dělá velký hluk.
+        ¿Tienen cobijas extra?|Máte další deky?
+        ¿Puedo extender mi estancia dos noches?|Můžu si pobyt prodloužit o dvě noci?
+        ¿Me ayuda a pedir un taxi, por favor?|Pomůžete mi prosím objednat taxi?`) },
 
       { name: 'U lékaře a v lékárně', items: T(`
-        No me siento bien.|Necítím se dobře.
-        Me duele el estómago.|Bolí mě břicho.
-        Tengo fiebre desde ayer.|Mám horečku od včerejška.
-        Necesito ver a un médico.|Potřebuju k lékaři.
-        ¿Dónde está la farmacia más cercana?|Kde je nejbližší lékárna?
-        ¿Tiene algo para la tos?|Máte něco na kašel?
-        Soy alérgico a la penicilina.|Jsem alergický na penicilin.
-        ¿Necesito receta?|Potřebuju na to recept?
-        ¿Cada cuánto lo tomo?|Jak často to mám brát?
-        Me picó un mosquito.|Štípl mě komár.
-        Me torcí el tobillo.|Vyvrtl jsem si kotník.
-        ¿Me da un comprobante para el seguro?|Dáte mi potvrzení pro pojišťovnu?
-        Llame a una ambulancia, por favor.|Zavolejte prosím sanitku.`) },
+        Me siento mal desde esta mañana.|Od rána je mi špatně.
+        Tengo dolor de cabeza y de garganta.|Bolí mě hlava a v krku.
+        Amanecí con calentura.|Ráno jsem se probudil s teplotou. (calentura = mex. horečka)
+        Necesito que me revise un doctor.|Potřebuju, aby mě prohlédl lékař.
+        ¿Hay una farmacia abierta cerca?|Je poblíž otevřená lékárna?
+        ¿Qué me recomienda para la diarrea?|Co mi doporučíte na průjem?
+        No puedo tomar aspirina.|Nesmím brát aspirin.
+        ¿Este medicamento se vende sin receta?|Prodává se tenhle lék bez receptu?
+        ¿Lo tomo antes o después de comer?|Beru to před jídlem, nebo po jídle?
+        Tengo muchas picaduras en las piernas.|Mám na nohou spoustu štípanců.
+        Me lastimé la rodilla jugando fútbol.|Zranil jsem si koleno při fotbale.
+        Necesito la factura para mi seguro.|Potřebuju fakturu pro pojišťovnu.
+        Llamen a emergencias, por favor.|Zavolejte prosím na tísňovou linku.`) },
 
       { name: 'Když nerozumím', items: T(`
-        ¿Puede repetirlo, por favor?|Můžete to zopakovat, prosím?
-        Más despacio, por favor.|Pomaleji, prosím.
-        No entendí bien.|Moc jsem nerozuměl.
-        ¿Qué significa esta palabra?|Co znamená tohle slovo?
-        ¿Cómo se dice esto en español?|Jak se tohle řekne španělsky?
-        ¿Cómo se escribe?|Jak se to píše?
-        ¿Me lo puede escribir?|Můžete mi to napsat?
-        Perdón, ¿qué dijiste?|Promiň, cos říkal?
-        Todavía estoy aprendiendo español.|Španělštinu se ještě učím.
-        ¿Habla inglés?|Mluvíte anglicky?
-        ¿Lo dije bien?|Řekl jsem to správně?
-        ¿A qué te refieres?|Co tím myslíš?`) },
+        ¿Me lo repite una vez más?|Zopakujete mi to ještě jednou?
+        ¿Puede hablar un poco más lento?|Můžete mluvit trochu pomaleji?
+        No alcancé a entender esa parte.|Tuhle část jsem nestihl pochopit.
+        ¿Qué quiere decir esa expresión?|Co znamená tenhle výraz?
+        ¿Cómo se llama esto en español?|Jak se tohle jmenuje španělsky?
+        ¿Se escribe con hache o sin hache?|Píše se to s h, nebo bez h?
+        ¿Me anota la dirección, por favor?|Napíšete mi prosím tu adresu?
+        Perdón, no te escuché bien.|Promiň, špatně jsem tě slyšel.
+        Mi español todavía es básico.|Moje španělština je ještě základní.
+        ¿Alguien habla checo aquí?|Mluví tu někdo česky?
+        ¿Se entiende lo que quiero decir?|Je rozumět, co chci říct?
+        No entiendo a qué te refieres.|Nechápu, na co narážíš.`) },
 
       { name: 'Domluva a plány', items: T(`
-        ¿Qué vas a hacer hoy?|Co dneska děláš?
-        ¿Tienes planes para el fin de semana?|Máš plány na víkend?
-        ¿Te gustaría ir a la playa?|Chtěl bys jít na pláž?
-        ¿Vamos por un café?|Půjdeme na kafe?
-        ¿A qué hora nos vemos?|V kolik se sejdeme?
-        ¿Dónde quedamos?|Kde se sejdeme?
-        Nos vemos en la plaza a las siete.|Sejdeme se na náměstí v sedm.
-        Me parece bien.|To zní dobře.
-        Hoy no puedo, ¿qué tal mañana?|Dneska nemůžu, co zítra?
-        Voy a llegar un poco tarde.|Přijdu trochu pozdě.
-        Ya voy en camino.|Už jsem na cestě.
-        Avísame cuando llegues.|Dej mi vědět, až dorazíš.
-        Te espero aquí.|Počkám tu na tebe.`) },
+        ¿Qué planes tienes para esta tarde?|Jaké máš plány na dnešní odpoledne?
+        ¿Vas a salir este fin de semana?|Půjdeš někam o víkendu?
+        ¿Te late ir al mercado mañana?|Chce se ti zítra na trh? (te late = mex. hovorově: máš chuť)
+        ¿Nos tomamos una cerveza al rato?|Dáme si za chvíli pivo?
+        ¿A qué hora nos encontramos?|V kolik se potkáme?
+        ¿Cuál es un buen punto de encuentro?|Jaké je dobré místo srazu?
+        Te veo en la entrada del metro.|Uvidíme se u vchodu do metra.
+        Me suena perfecto.|To mi zní skvěle.
+        Mañana me queda mejor.|Zítra se mi to hodí líp.
+        Perdón, voy con unos minutos de retraso.|Promiň, mám pár minut zpoždění.
+        Ya casi llego.|Už skoro jsem tam.
+        Mándame un mensaje cuando salgas.|Pošli mi zprávu, až vyjdeš.
+        Te espero en la esquina.|Počkám na tebe na rohu.`) },
 
       { name: 'Prosby, díky a omluvy', items: T(`
-        ¿Me puede ayudar, por favor?|Můžete mi prosím pomoct?
-        ¿Me hace un favor?|Uděláte mi laskavost?
-        ¿Le molesta si abro la ventana?|Vadí vám, když otevřu okno?
-        Muchas gracias por todo.|Moc děkuju za všechno.
-        Muy amable.|To je od vás moc milé.
-        No hay de qué.|Není zač.
-        Perdón por la tardanza.|Promiňte, že jdu pozdě.
-        Lo siento, fue sin querer.|Promiň, nebylo to schválně.
-        Disculpe, ¿está ocupado este asiento?|Promiňte, je tohle místo obsazené?
-        Con permiso, me bajo aquí.|S dovolením, tady vystupuju.
-        No se preocupe.|Nedělejte si starosti.
-        Gracias por la invitación.|Díky za pozvání.
-        Te debo una.|Mám to u tebe.`) },
+        ¿Me echas una mano, por favor?|Pomůžeš mi prosím?
+        ¿Sería tan amable de ayudarme?|Byl byste tak laskav a pomohl mi?
+        ¿Puedo sentarme aquí?|Můžu si sem sednout?
+        Se lo agradezco muchísimo.|Moc vám za to děkuju.
+        Es usted muy gentil.|Jste moc laskavý.
+        Con gusto.|Rádo se stalo.
+        Disculpe la demora.|Promiňte to zpoždění.
+        Perdón, no fue mi intención.|Promiň, to jsem nechtěl.
+        ¿Este lugar está libre?|Je tohle místo volné?
+        Permítame pasar, por favor.|Dovolíte, prosím, projdu.
+        No se preocupe por mí.|Kvůli mně si nedělejte starosti.
+        Gracias por acordarte de mí.|Díky, že sis na mě vzpomněl.
+        Te debo un café.|Dlužím ti kafe.`) },
 
       { name: 'Problémy a nouze', items: T(`
-        ¡Ayúdeme, por favor!|Pomozte mi, prosím!
-        Me robaron la cartera.|Ukradli mi peněženku.
-        Perdí mi pasaporte.|Ztratil jsem pas.
-        ¿Dónde está la policía?|Kde je policie?
-        Quiero poner una denuncia.|Chci podat trestní oznámení.
-        Mi celular no tiene batería.|Mám vybitý mobil.
-        ¿Puedo cargar el celular aquí?|Můžu si tu nabít mobil?
-        El cajero se tragó mi tarjeta.|Bankomat mi spolkl kartu.
-        Necesito bloquear mi tarjeta.|Potřebuju si zablokovat kartu.
-        Perdí el autobús.|Ujel mi autobus.
-        Me cancelaron el vuelo.|Zrušili mi let.
-        ¿Hay alguien que hable inglés?|Je tu někdo, kdo mluví anglicky?
-        Es una emergencia.|Je to naléhavé.`) },
+        ¡Necesito ayuda ahora mismo!|Potřebuju pomoc hned teď!
+        Me quitaron el celular en el metro.|V metru mi sebrali mobil.
+        No encuentro mi pasaporte.|Nemůžu najít pas.
+        ¿Dónde puedo reportar un robo?|Kde můžu nahlásit krádež?
+        Quiero denunciar el robo de mi mochila.|Chci nahlásit krádež batohu.
+        Mi teléfono está a punto de apagarse.|Mobil se mi každou chvíli vypne.
+        ¿Tiene un cargador que me preste?|Máte nabíječku, kterou mi půjčíte?
+        El cajero no me devolvió la tarjeta.|Bankomat mi nevrátil kartu.
+        Tengo que cancelar mi tarjeta de inmediato.|Musím kartu okamžitě zrušit.
+        Se me fue el último camión.|Ujel mi poslední autobus. (camión = mex. autobus)
+        Mi vuelo fue cancelado esta mañana.|Dnes ráno mi zrušili let.
+        Necesito un traductor, por favor.|Potřebuju prosím tlumočníka.
+        Es urgente, llamen a la policía.|Je to urgentní, zavolejte policii.`) },
 
       { name: 'Telefon a zprávy', items: T(`
-        ¿Me pasas tu número?|Dáš mi svoje číslo?
-        Te mando un mensaje.|Pošlu ti zprávu.
-        ¿Tienes WhatsApp?|Máš WhatsApp?
-        No tengo señal aquí.|Nemám tu signál.
-        Se cortó la llamada.|Hovor se přerušil.
-        Te marco más tarde.|Zavolám ti později.
-        ¿Me escuchas?|Slyšíš mě?
-        No te escucho bien.|Špatně tě slyším.
-        ¿Hay wifi aquí?|Je tu wifi?
-        Se me acabaron los datos.|Došla mi data.
-        ¿Dónde puedo comprar un chip?|Kde si můžu koupit SIM kartu?
-        Te mando la ubicación.|Pošlu ti polohu.`) },
+        ¿Cuál es tu número de celular?|Jaké je tvoje číslo na mobil?
+        Te escribo por mensaje en un rato.|Za chvíli ti napíšu zprávu.
+        ¿Te puedo agregar a WhatsApp?|Můžu si tě přidat na WhatsAppu?
+        Aquí no entra la señal.|Tady není signál.
+        La llamada se interrumpió.|Hovor se přerušil.
+        Te llamo en la noche.|Zavolám ti večer.
+        ¿Me oyes bien ahora?|Slyšíš mě teď dobře?
+        Se escucha con mucho ruido.|Je slyšet velký šum.
+        ¿Cuál es la red wifi de este lugar?|Jaká je tady wifi síť?
+        Ya no tengo datos móviles.|Už nemám mobilní data.
+        ¿Dónde venden chips para celular?|Kde prodávají SIM karty?
+        Te comparto mi ubicación en tiempo real.|Nasdílím ti svou polohu v reálném čase.`) },
 
       { name: 'Častá slovní spojení', items: T(`
-        hacer una pregunta|položit otázku
-        tomar una decisión|rozhodnout se
-        tener prisa|spěchat
-        darse prisa|pospíšit si
-        dar un paseo|jít se projít
-        tomar algo|dát si něco (k pití)
-        pasarla bien|užít si to; mít se dobře
-        hacer caso|poslechnout (koho); dbát (na co)
-        perder el tiempo|ztrácet čas
-        cumplir años|mít narozeniny
-        hacer falta|být potřeba
-        poner atención|dávat pozor
-        pedir un favor|požádat o laskavost
-        sacar una foto|vyfotit (něco)`) },
+        hacer una reserva|udělat rezervaci
+        tomar el autobús|jet autobusem
+        tener hambre|mít hlad
+        tener cuidado|dávat pozor; být opatrný
+        dar una vuelta|projít se; objet to dokola
+        echarse una siesta|dát si šlofíka
+        pasar un buen rato|dobře se pobavit
+        tener razón|mít pravdu
+        perder las llaves|ztratit klíče
+        cumplir una promesa|dodržet slib
+        hacer calor|být horko (o počasí)
+        prestar atención|věnovat pozornost
+        pedir la cuenta|požádat o účet
+        tomar el sol|opalovat se`) },
     ],
   });
 })();
